@@ -1,0 +1,24 @@
+# Moves the progress of a dig or a hold restoration. Province scope.
+# full = the share of the whole operation, half = the same for doubled digs.
+# A doubled dig has no real_dig_progress: it is built for twice its time and ended by diggy.118 once
+# construction_progress + cons_prog reaches 1. These are the digs from saves from before real_dig_progress
+change_dig_progress = {
+	if = {
+		limit = {
+			is_capital = yes
+			has_construction = digging_deeper
+			NOT = { has_province_flag = real_dig_progress }
+		}
+		hidden_effect = { change_variable = { cons_prog = $half$ } }
+		tooltip = { change_variable = { cons_prog = $full$ } }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_construction = digging_deeper
+				has_construction = restoring_hold
+			}
+		}
+		add_construction_progress = $full$
+	}
+}
