@@ -1,0 +1,83 @@
+# The effects of siege spells on the map. Each spell is recognised by the province modifier it adds.
+# In the triggers of those that play once, PREV is the country that casts the spell.
+
+# The player hears the impacts of their own spells everywhere, those of the AI only when zoomed in close
+spell_fireball = {
+	entity = spell_fireball_entity
+	setting = spell_effects
+	modifier = fireball_cheese_protection
+	duration = 10
+	trigger = { PREV = { ai = no } }
+}
+spell_fireball_ai = {
+	entity = spell_fireball_ai_entity
+	setting = spell_effects
+	modifier = fireball_cheese_protection
+	duration = 10
+	trigger = { PREV = { ai = yes } }
+}
+
+spell_meteor_swarm = {
+	entity = spell_meteor_swarm_entity
+	setting = spell_effects
+	modifier = evocation_2_meteor_swarm_local_mod
+	duration = 12
+	trigger = { PREV = { ai = no } }
+}
+spell_meteor_swarm_ai = {
+	entity = spell_meteor_swarm_ai_entity
+	setting = spell_effects
+	modifier = evocation_2_meteor_swarm_local_mod
+	duration = 12
+	trigger = { PREV = { ai = yes } }
+}
+
+spell_dominate = {
+	entity = spell_dominate_entity
+	setting = spell_effects
+	modifier = enchantment_3_dominate_to_surrender_local_mod
+	duration = 10
+	sound = lose_prestige
+}
+
+spell_enlarge = {
+	entity = spell_enlarge_entity
+	scale = 1.2
+	setting = spell_effects
+	modifier = transmutation_1_mass_enlarge_local_mod
+	duration = 8
+	sound = sfx_siege_sortie_02
+}
+
+# There for as long as the spell lasts
+spell_ward = {
+	entity = spell_ward_entity
+	setting = spell_effects
+	trigger = {
+		OR = {
+			has_province_modifier = abjuration_1_ward_mod_0
+			has_province_modifier = abjuration_1_ward_mod_1
+			has_province_modifier = abjuration_1_ward_mod_2
+			has_province_modifier = abjuration_1_ward_mod_3
+		}
+	}
+}
+spell_ward_sound = {
+	setting = spell_effects
+	modifier = abjuration_1_ward_mod_0
+	modifier = abjuration_1_ward_mod_1
+	modifier = abjuration_1_ward_mod_2
+	modifier = abjuration_1_ward_mod_3
+	sound = battle_event_swordhit_4
+}
+
+spell_contagion = {
+	entity = spell_contagion_entity
+	setting = spell_effects
+	trigger = { has_province_modifier = necromancy_1_contagion_local_mod }
+}
+spell_contagion_sound = {
+	setting = spell_effects
+	modifier = necromancy_1_contagion_local_mod
+	sound = battle_event_splinter_2
+}

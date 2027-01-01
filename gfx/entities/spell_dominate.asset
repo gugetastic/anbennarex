@@ -1,0 +1,8 @@
+# Dominate to Surrender: spirals, once per cast.
+entity = {
+	name = "spell_dominate_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_dominate" keep_particle = yes }
+	}
+}

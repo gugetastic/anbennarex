@@ -1,0 +1,4 @@
+spell_effects = {
+	category = map
+	default = yes
+}

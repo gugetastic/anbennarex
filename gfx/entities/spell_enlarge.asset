@@ -1,0 +1,28 @@
+# Mass Enlarge: a giant soldier fighting at the besieged city for ~3 seconds, appearing and vanishing in
+# a magic puff. A unit mesh can't fade and entity-state timers are ignored, so the timing comes from an
+# ANIMATION (wall-clock): the invisible carrier's bone holds the giant for 3 s, then sinks it and drops it
+# far below the map (spell_enlarge_carrier.anim). The puffs are
+# timed events on the carrier, which itself never moves. Size = `scale` in common/map_effects.
+
+entity = {
+	name = "spell_enlarge_entity"
+	pdxmesh = "spell_enlarge_carrier_mesh"
+	attach = {
+		giant_node = "spell_enlarge_giant_entity"
+	}
+	state = { name = "idle" animation = "idle"
+		event = { time = 0 particle = "spell_enlarge_puff" keep_particle = yes }     # appear
+		event = { time = 3.0 particle = "spell_enlarge_puff" keep_particle = yes }   # vanish (sink starts)
+	}
+}
+
+# The giant: vanilla western level-1 halberdier (westerngfx_INFANTRY_1's mesh + halberd), its default
+# state playing the battle animation on loop.
+entity = {
+	name = "spell_enlarge_giant_entity"
+	pdxmesh = "western_generic_01_type1"
+	state = { name = "idle" animation = "attack" }
+	attach = {
+		Right_hand_node = "western_halbard"
+	}
+}

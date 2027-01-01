@@ -1,0 +1,58 @@
+objectTypes = {
+
+	# Spell VFX particles (see gfx/particles/)
+	pdxparticle = {
+		name = "spell_fireball"
+		type = "spell_fireball"
+		scale = 1.0
+	}
+
+	pdxparticle = {
+		name = "spell_ward_dome"
+		type = "spell_ward_dome"
+		scale = 1.0
+	}
+
+	pdxparticle = {
+		name = "spell_contagion"
+		type = "spell_contagion"
+		scale = 1.0
+	}
+
+	pdxparticle = {
+		name = "spell_dominate"
+		type = "spell_dominate"
+		scale = 1.0
+	}
+
+	pdxparticle = {
+		name = "spell_enlarge_puff"
+		type = "spell_enlarge_puff"
+		scale = 1.0
+	}
+
+	# Mass Enlarge invisible node carrier;
+	# its "idle" animation moves giant_node (the giant is attached to it).
+	pdxmesh = {
+		name = "spell_enlarge_carrier_mesh"
+		file = "gfx/models/spell_vfx/spell_enlarge_carrier.mesh"
+		animation = { id = "idle" type = "spell_enlarge_carrier_anim" }
+		scale = 1.0
+		cull_distance = 9999.0f
+	}
+
+	# Contagion ground disc
+	pdxmesh = {
+		name = "spell_contagion_disc_mesh"
+		file = "gfx/models/spell_vfx/spell_contagion_disc.mesh"
+		scale = 1.0
+		cull_distance = 9999.0f
+	}
+
+	# Meteor swarm
+	pdxparticle = {
+		name = "spell_meteor_swarm"
+		type = "spell_meteor_swarm"
+		scale = 1.0
+	}
+}

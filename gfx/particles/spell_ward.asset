@@ -1,0 +1,163 @@
+#####################################################################
+# Spell VFX: WARD (Protective Ward + Mass Ward) - persistent, loops for as long as the ward lasts.
+# Entity origin = ground at the city. Dome radius 6.
+#
+# spell_ward_dome = the whole dome made of soft additive specks spawned on an upper
+#                   half-sphere (sphere emitter, pitch 0 = horizon .. 90 = top). A sphere of specks
+#                   looks brighter at its silhouette, like an energy shield.
+#
+# duration = -1: emit forever. The 'shimmer' animation fades every speck in and out (no popping).
+#####################################################################
+particle = {
+	name = "spell_ward_dome"
+
+	# shell, lower band (horizon .. 50 deg): most of the dome's surface area
+	subsystem = {
+		max_amount = 200
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 6 0.1 }
+		sphere_emitter_pitch = { 25 25 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 0 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 45 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 3 1 }
+		size = { 2.6 0.6 }
+		color = {
+			r = { 205 }
+			g = { 215 }
+			b = { 230 }
+			alpha = { 45,shimmer }
+		}
+		velocity = { 0 }
+		rotation = { spin 180 }
+	}
+
+	# shell, cap (50 .. 90 deg): smaller area, so fewer specks
+	subsystem = {
+		max_amount = 80
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 6 0.1 }
+		sphere_emitter_pitch = { 70 20 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 0 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 15 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 3 1 }
+		size = { 2.6 0.6 }
+		color = {
+			r = { 205 }
+			g = { 215 }
+			b = { 230 }
+			alpha = { 35,shimmer }
+		}
+		velocity = { 0 }
+		rotation = { spin 180 }
+	}
+
+	# rim: brighter ring where the dome meets the ground
+	subsystem = {
+		max_amount = 100
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 6 0.1 }
+		sphere_emitter_pitch = { 1 1 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 0.2 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 40 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 2 0.5 }
+		size = { 1.4 0.3 }
+		color = {
+			r = { 235 }
+			g = { 240 }
+			b = { 250 }
+			alpha = { 90,shimmer }
+		}
+		velocity = { 0 }
+	}
+
+	# motes: tiny bright specks drifting up inside the dome
+	subsystem = {
+		max_amount = 30
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 3 2.5 }
+		sphere_emitter_pitch = { 3 3 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 0.5 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 8 }
+		velocity_pitch = { 90 10 }
+		velocity_yaw = { 0 180 }
+		life = { 3 1 }
+		size = { 0.22 0.08 }
+		color = {
+			r = { 240 }
+			g = { 245 }
+			b = { 255 }
+			alpha = { 170,shimmer }
+		}
+		velocity = { 0.8 0.3 }
+	}
+
+	animation = {
+		time = "life_abs"
+		name = "spin"
+		start = 0
+		duration = 7
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 2
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# fade in, hold, fade out over each speck's life
+	animation = {
+		time = "life"
+		name = "shimmer"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.3 1
+			0.7 1
+			1 0
+		}
+	}
+}

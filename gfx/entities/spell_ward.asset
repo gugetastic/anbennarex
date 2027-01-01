@@ -1,0 +1,9 @@
+# The dome of Protective Ward and Mass Ward, for as long as the spell lasts (common/map_effects). It is made of particles
+# on an invisible mesh. The sound of the cast is an entry of its own there, a sound in here would play again and again.
+entity = {
+	name = "spell_ward_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_ward_dome" keep_particle = yes }
+	}
+}

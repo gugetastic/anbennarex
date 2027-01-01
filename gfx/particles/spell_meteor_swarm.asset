@@ -1,0 +1,2396 @@
+#####################################################################
+# Spell VFX: METEOR SWARM
+# Each meteor is a small fireball strike: head + comet tail fall from y=45 at 64/s (0.7 s),
+# then flash/burst/sparks/smoke at its landing spot. Entity origin = ground at the city.
+#####################################################################
+particle = {
+	name = "spell_meteor_swarm"
+
+	######## meteor 1: launch 0.00 s, lands at (0.00, 0.00) at 0.70 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 0.00 y = 45 z = 0.00 }
+		start = 0.00
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0.00 y = 45 z = 0.00 }
+		start = 0.00
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 0.00 y = 45 z = 0.00 }
+		start = 0.00
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0.00 y = 1 z = 0.00 }
+		start = 0.70
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 0.00 y = 1 z = 0.00 }
+		start = 0.70
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0.00 y = 1 z = 0.00 }
+		start = 0.70
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 0.00 y = 3 z = 0.00 }
+		start = 0.85
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 2: launch 0.17 s, lands at (-4.00, 2.50) at 0.87 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -4.00 y = 45 z = 2.50 }
+		start = 0.17
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -4.00 y = 45 z = 2.50 }
+		start = 0.17
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -4.00 y = 45 z = 2.50 }
+		start = 0.17
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -4.00 y = 1 z = 2.50 }
+		start = 0.87
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -4.00 y = 1 z = 2.50 }
+		start = 0.87
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -4.00 y = 1 z = 2.50 }
+		start = 0.87
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = -4.00 y = 3 z = 2.50 }
+		start = 1.02
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 3: launch 0.31 s, lands at (3.50, -2.50) at 1.01 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.50 y = 45 z = -2.50 }
+		start = 0.31
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.50 y = 45 z = -2.50 }
+		start = 0.31
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.50 y = 45 z = -2.50 }
+		start = 0.31
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.50 y = 1 z = -2.50 }
+		start = 1.01
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.50 y = 1 z = -2.50 }
+		start = 1.01
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.50 y = 1 z = -2.50 }
+		start = 1.01
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 3.50 y = 3 z = -2.50 }
+		start = 1.16
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 4: launch 0.46 s, lands at (1.50, 4.50) at 1.16 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.50 y = 45 z = 4.50 }
+		start = 0.46
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.50 y = 45 z = 4.50 }
+		start = 0.46
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.50 y = 45 z = 4.50 }
+		start = 0.46
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.50 y = 1 z = 4.50 }
+		start = 1.16
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.50 y = 1 z = 4.50 }
+		start = 1.16
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.50 y = 1 z = 4.50 }
+		start = 1.16
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 1.50 y = 3 z = 4.50 }
+		start = 1.31
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 5: launch 0.63 s, lands at (-3.00, -4.00) at 1.33 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -3.00 y = 45 z = -4.00 }
+		start = 0.63
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -3.00 y = 45 z = -4.00 }
+		start = 0.63
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -3.00 y = 45 z = -4.00 }
+		start = 0.63
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -3.00 y = 1 z = -4.00 }
+		start = 1.33
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -3.00 y = 1 z = -4.00 }
+		start = 1.33
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -3.00 y = 1 z = -4.00 }
+		start = 1.33
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = -3.00 y = 3 z = -4.00 }
+		start = 1.48
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 6: launch 0.72 s, lands at (5.00, 1.00) at 1.42 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 5.00 y = 45 z = 1.00 }
+		start = 0.72
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 5.00 y = 45 z = 1.00 }
+		start = 0.72
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 5.00 y = 45 z = 1.00 }
+		start = 0.72
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 5.00 y = 1 z = 1.00 }
+		start = 1.42
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 5.00 y = 1 z = 1.00 }
+		start = 1.42
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 5.00 y = 1 z = 1.00 }
+		start = 1.42
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 5.00 y = 3 z = 1.00 }
+		start = 1.57
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 7: launch 0.90 s, lands at (-5.50, -1.00) at 1.60 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.50 y = 45 z = -1.00 }
+		start = 0.90
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.50 y = 45 z = -1.00 }
+		start = 0.90
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.50 y = 45 z = -1.00 }
+		start = 0.90
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.50 y = 1 z = -1.00 }
+		start = 1.60
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.50 y = 1 z = -1.00 }
+		start = 1.60
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.50 y = 1 z = -1.00 }
+		start = 1.60
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = -5.50 y = 3 z = -1.00 }
+		start = 1.75
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 8: launch 1.08 s, lands at (3.00, 3.50) at 1.78 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.00 y = 45 z = 3.50 }
+		start = 1.08
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.00 y = 45 z = 3.50 }
+		start = 1.08
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.00 y = 45 z = 3.50 }
+		start = 1.08
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.00 y = 1 z = 3.50 }
+		start = 1.78
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 3.00 y = 1 z = 3.50 }
+		start = 1.78
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 3.00 y = 1 z = 3.50 }
+		start = 1.78
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 3.00 y = 3 z = 3.50 }
+		start = 1.93
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 9: launch 1.25 s, lands at (-1.50, 5.50) at 1.95 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -1.50 y = 45 z = 5.50 }
+		start = 1.25
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -1.50 y = 45 z = 5.50 }
+		start = 1.25
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -1.50 y = 45 z = 5.50 }
+		start = 1.25
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -1.50 y = 1 z = 5.50 }
+		start = 1.95
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -1.50 y = 1 z = 5.50 }
+		start = 1.95
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -1.50 y = 1 z = 5.50 }
+		start = 1.95
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = -1.50 y = 3 z = 5.50 }
+		start = 2.10
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 10: launch 1.41 s, lands at (1.00, -5.00) at 2.11 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.00 y = 45 z = -5.00 }
+		start = 1.41
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.00 y = 45 z = -5.00 }
+		start = 1.41
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.00 y = 45 z = -5.00 }
+		start = 1.41
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.00 y = 1 z = -5.00 }
+		start = 2.11
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 1.00 y = 1 z = -5.00 }
+		start = 2.11
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 1.00 y = 1 z = -5.00 }
+		start = 2.11
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 1.00 y = 3 z = -5.00 }
+		start = 2.26
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 11: launch 1.62 s, lands at (-5.00, 4.50) at 2.32 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.00 y = 45 z = 4.50 }
+		start = 1.62
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.00 y = 45 z = 4.50 }
+		start = 1.62
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.00 y = 45 z = 4.50 }
+		start = 1.62
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.00 y = 1 z = 4.50 }
+		start = 2.32
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = -5.00 y = 1 z = 4.50 }
+		start = 2.32
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = -5.00 y = 1 z = 4.50 }
+		start = 2.32
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = -5.00 y = 3 z = 4.50 }
+		start = 2.47
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+	######## meteor 12: launch 1.88 s, lands at (4.50, -4.50) at 2.58 s ########
+
+	# head: fire cluster (a smaller fireball head)
+	subsystem = {
+		max_amount = 25
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 4.50 y = 45 z = -4.50 }
+		start = 1.88
+		duration = 0.04
+		emission = { 600 }
+		velocity_pitch = { -90 2 }
+		velocity_yaw = { 0 180 }
+		life = { 0.7 0 }
+		size = { 1.4 0.4 }
+		color = {
+			r = { 255 }
+			g = { 140 }
+			b = { 40 }
+			alpha = { 230 }
+		}
+		velocity = { 64 2 }
+		rotation = { spin2 180 }
+	}
+
+	# head: glow
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 4.50 y = 45 z = -4.50 }
+		start = 1.88
+		duration = 0.02
+		emission = { 100 }
+		velocity_pitch = { -90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.7 0 }
+		size = { 4.5 0 }
+		color = {
+			r = { 255 }
+			g = { 170 }
+			b = { 70 }
+			alpha = { 110 }
+		}
+		velocity = { 64 0 }
+	}
+
+	# tail: comet streak
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 4.50 y = 45 z = -4.50 }
+		start = 1.88
+		duration = 0.7
+		emission = { 200 }
+		velocity_pitch = { -90 1 }
+		velocity_yaw = { 0 180 }
+		life = { 0.9 0 }
+		size = { 0.9,tail_grow 0.15 }
+		color = {
+			r = { 255 }
+			g = { 120 }
+			b = { 30 }
+			alpha = { 160,tail_fade }
+		}
+		velocity = { 64 0 }
+		rotation = { spin2 180 }
+	}
+
+	# impact: flash
+	subsystem = {
+		max_amount = 3
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 4.50 y = 1 z = -4.50 }
+		start = 2.58
+		duration = 0.04
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.3 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 200 }
+			b = { 120 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	# impact: fire burst
+	subsystem = {
+		max_amount = 150
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/fire.dds"
+		}
+		position = { x = 4.50 y = 1 z = -4.50 }
+		start = 2.58
+		duration = 0.2
+		emission = { 700 }
+		velocity_pitch = { 35 35 }
+		velocity_yaw = { 0 180 }
+		life = { 0.6 0.25 }
+		size = { 1.7,shrink 0.4 }
+		color = {
+			r = { 255 }
+			g = { 110 }
+			b = { 20 }
+			alpha = { 220,flame_fade }
+		}
+		velocity = { 7 3 }
+		rotation = { spin2 180 }
+		force = drag,upforce
+	}
+
+	# impact: sparks
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 4.50 y = 1 z = -4.50 }
+		start = 2.58
+		duration = 0.12
+		emission = { 500 }
+		velocity_pitch = { 45 40 }
+		velocity_yaw = { 0 180 }
+		life = { 1.1 0.4 }
+		size = { 0.16 0.05 }
+		color = {
+			r = { 255 }
+			g = { 160 }
+			b = { 50 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 10 4 }
+		force = gravity,drag
+	}
+
+	# impact: smoke puff
+	subsystem = {
+		max_amount = 20
+		sort = "depth"
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 4.50 y = 3 z = -4.50 }
+		start = 2.73
+		duration = 0.8
+		emission = { 10 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 2 0.8 }
+		size = { 1.2,size_increase 0.3 }
+		color = {
+			r = { 55 }
+			g = { 45 }
+			b = { 40 }
+			alpha = { 45,smoke_fade }
+		}
+		velocity = { 1.2 0.4 }
+		rotation = { spin 180 }
+		force = upforce,chaos,drag
+	}
+
+
+	######## SHARED ANIMATIONS ########
+
+	animation = {
+		time = "life_abs"
+		name = "spin"
+		start = 0
+		duration = 7
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 2
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	animation = {
+		time = "life_abs"
+		name = "spin2"
+		start = 0
+		duration = 7
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 4
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# tail: faint at the top of the streak, bright near the head
+	animation = {
+		time = "life"
+		name = "tail_fade"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.75 1
+			1 0.4
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "tail_grow"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0.3
+		maxValue = 1
+		curve = {
+			0 0
+			0.75 1
+			1 1
+		}
+	}
+
+	# impact flash: size 0 -> 11 -> 0 (smaller than the fireball's 18)
+	animation = {
+		time = "life"
+		name = "flash_size"
+		start = 0
+		duration = 1
+		op = "ABS"
+		minValue = 0
+		maxValue = 11
+		curve = {
+			0 0.4
+			0.2 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "flame_fade"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0.5
+			0.15 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "fade_out"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "shrink"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0.25
+		maxValue = 1
+		curve = {
+			0 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "size_increase"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 1
+		maxValue = 3
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "smoke_fade"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.15 1
+			1 0
+		}
+	}
+
+	######## FORCES ########
+
+	force = {
+		type = "planar"
+		name = "upforce"
+		direction = { 0 1 0 }
+		amount = 1.5
+	}
+
+	force = {
+		type = "planar"
+		name = "gravity"
+		direction = { 0 -1 0 }
+		amount = 6.0
+	}
+
+	force = {
+		type = "turbulence"
+		name = "chaos"
+		amount = 2.0
+	}
+
+	force = {
+		type = "friction"
+		name = "drag"
+		amount = 3.0
+	}
+}

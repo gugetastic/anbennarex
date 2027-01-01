@@ -1,0 +1,186 @@
+#####################################################################
+# Spell VFX: MASS ENLARGE puff - one-shot burst that hides the giant popping in and out (~1.5 s).
+# Entity origin = ground at the city. The scale in common/map_effects (1.2) also scales these particles, so y=8 here
+# = ~9.6 on the map: the middle of the ~20-unit giant.
+#
+# dust     : soft golden-white clouds billowing out around the giant
+# sparkles : bright golden specks bursting outward and drifting down
+# flash    : a quick soft glow at the start
+#####################################################################
+particle = {
+	name = "spell_enlarge_puff"
+
+	# dust
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 4 2 }
+		sphere_emitter_pitch = { 0 90 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 0 y = 8 z = 0 }
+		start = 0
+		duration = 0.15
+		emission = { 400 }
+		velocity_pitch = { 0 90 }
+		velocity_yaw = { 0 180 }
+		life = { 1.4 0.4 }
+		size = { 4,dust_grow 1 }
+		color = {
+			r = { 245 }
+			g = { 225 }
+			b = { 170 }
+			alpha = { 170,fade_io }
+		}
+		velocity = { 3 1 }
+		rotation = { spin 180 }
+		force = drag
+	}
+
+	# sparkles
+	subsystem = {
+		max_amount = 120
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 2.5 2 }
+		sphere_emitter_pitch = { 0 90 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 8 z = 0 }
+		start = 0
+		duration = 0.2
+		emission = { 600 }
+		velocity_pitch = { 0 90 }
+		velocity_yaw = { 0 180 }
+		life = { 1.3 0.4 }
+		size = { 0.35 0.12 }
+		color = {
+			r = { 255 }
+			g = { 215 }
+			b = { 110 }
+			alpha = { 255,fade_out }
+		}
+		velocity = { 7 3 }
+		force = drag,gravity
+	}
+
+	# flash
+	subsystem = {
+		max_amount = 2
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 8 z = 0 }
+		start = 0
+		duration = 0.03
+		emission = { 100 }
+		velocity_pitch = { 0 0 }
+		velocity_yaw = { 0 0 }
+		life = { 0.5 0 }
+		size = { 0,flash_size }
+		color = {
+			r = { 255 }
+			g = { 230 }
+			b = { 160 }
+			alpha = { 200,fade_out }
+		}
+		velocity = { 0 }
+	}
+
+	animation = {
+		time = "life_abs"
+		name = "spin"
+		start = 0
+		duration = 7
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 2
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "fade_io"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.15 1
+			0.6 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "fade_out"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "dust_grow"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 1
+		maxValue = 2.2
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# flash: size 0 -> 16 -> 0
+	animation = {
+		time = "life"
+		name = "flash_size"
+		start = 0
+		duration = 1
+		op = "ABS"
+		minValue = 0
+		maxValue = 16
+		curve = {
+			0 0.4
+			0.2 1
+			1 0
+		}
+	}
+
+	force = {
+		type = "friction"
+		name = "drag"
+		amount = 3.0
+	}
+
+	force = {
+		type = "planar"
+		name = "gravity"
+		direction = { 0 -1 0 }
+		amount = 4.0
+	}
+}

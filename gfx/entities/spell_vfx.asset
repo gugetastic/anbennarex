@@ -1,0 +1,20 @@
+# The fireball, on an invisible mesh. It falls for 0.7 s, see gfx/particles/spell_fireball.asset.
+entity = {
+	name = "spell_fireball_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_fireball" keep_particle = yes }
+		# impact: the fireball head reaches the ground at 0.7 s (see spell_fireball.asset)
+		event = { time = 0.7 sound = { soundeffect = "spellvfx_fireball_impact" } }
+	}
+}
+
+# Same fireball for AI casts: 3D impact sound, only audible when zoomed in close (spellvfx_sounds.asset).
+entity = {
+	name = "spell_fireball_ai_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_fireball" keep_particle = yes }
+		event = { time = 0.7 sound = { soundeffect = "spellvfx_fireball_impact_3d" } }
+	}
+}

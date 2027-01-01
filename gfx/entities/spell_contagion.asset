@@ -1,0 +1,9 @@
+# Contagion, for as long as the spell lasts (common/map_effects). The mesh is the flat green disc on the ground,
+# the flies and the smoke are the particle.
+entity = {
+	name = "spell_contagion_entity"
+	pdxmesh = "spell_contagion_disc_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_contagion" keep_particle = yes }
+	}
+}

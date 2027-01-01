@@ -1,0 +1,142 @@
+#####################################################################
+# Spell VFX: CONTAGION - persistent, loops while necromancy_1_contagion_local_mod lasts (2 years,
+# removed early when the siege succeeds). Entity origin = ground at the city. Disc radius 6 = same as the ward.
+#
+# (the green ground disc is NOT a particle: EU4 particles are always camera-facing, and `billboard = no`
+#  draws a broken quad. It is the carrier's mesh)
+# (a glowing green ring around the disc was removed on request 2026-09-30)
+# flies   : small black specks buzzing over the fort on jittery paths (strong turbulence + drag)
+# smoke   : faint sickly-green wisps rising
+#
+# duration = -1: emit forever. 'fade_io' fades every particle in and out (no popping).
+#####################################################################
+particle = {
+	name = "spell_contagion"
+
+	# flies: small black specks buzzing over the fort
+	subsystem = {
+		max_amount = 90
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 2.8 2.6 }
+		sphere_emitter_pitch = { 0 0 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 1.5 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 30 }
+		velocity_pitch = { 50 40 }
+		velocity_yaw = { 0 180 }
+		life = { 3 1 }
+		size = { 0.22 0.06 }
+		color = {
+			r = { 10 }
+			g = { 10 }
+			b = { 8 }
+			alpha = { 230,fade_io }
+		}
+		velocity = { 1.4 0.6 }
+		force = buzz,drag
+	}
+
+	# smoke: faint sickly-green wisps
+	subsystem = {
+		max_amount = 30
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 2.8 2.6 }
+		sphere_emitter_pitch = { 0 0 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAlphaBlend"
+			file = "gfx/particles/cloud.dds"
+		}
+		position = { x = 0 y = 1 z = 0 }
+		start = 0
+		duration = -1
+		emission = { 6 }
+		velocity_pitch = { 90 10 }
+		velocity_yaw = { 0 180 }
+		life = { 4.5 1 }
+		size = { 1.4,smoke_grow 0.4 }
+		color = {
+			r = { 95 }
+			g = { 140 }
+			b = { 60 }
+			alpha = { 55,fade_io }
+		}
+		velocity = { 1 0.3 }
+		rotation = { spin 180 }
+		force = wobble
+	}
+
+	animation = {
+		time = "life_abs"
+		name = "spin"
+		start = 0
+		duration = 7
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 2
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# fade in, hold, fade out over each particle's life
+	animation = {
+		time = "life"
+		name = "fade_io"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.2 1
+			0.7 1
+			1 0
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "smoke_grow"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 1
+		maxValue = 3
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# gentle random drift -> wobbly, organic paths (smoke)
+	force = {
+		type = "turbulence"
+		name = "wobble"
+		amount = 1.2
+	}
+
+	# flies: strong jitter, drag keeps them swarming in place instead of flying off
+	force = {
+		type = "turbulence"
+		name = "buzz"
+		amount = 7.0
+	}
+
+	force = {
+		type = "friction"
+		name = "drag"
+		amount = 2.5
+	}
+}

@@ -1,0 +1,179 @@
+#####################################################################
+# Spell VFX: DOMINATE TO SURRENDER - one-shot hypnosis.
+# spellvfx_spiral.dds is a white spiral, tinted purple here.
+# Particles are camera-facing, so the spirals always face the viewer; `rotation` + the spin
+# animations make them turn.
+# Entity origin = ground at the city.
+#
+# big spiral : one large spiral hovering over the city, fading in, spinning, fading out (~3.5 s)
+# rising     : smaller spirals released over ~2 s, floating up while spinning and growing
+# sparkles   : tiny purple specks drifting up
+#####################################################################
+particle = {
+	name = "spell_dominate"
+
+	# big spiral over the city
+	subsystem = {
+		max_amount = 1
+		sort = "depth"
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/spellvfx_spiral.dds"
+		}
+		position = { x = 0 y = 7 z = 0 }
+		start = 0
+		duration = 0.05
+		emission = { 100 }
+		velocity_pitch = { 90 0 }
+		velocity_yaw = { 0 0 }
+		life = { 3.5 0 }
+		size = { 9,big_pulse }
+		color = {
+			r = { 190 }
+			g = { 90 }
+			b = { 255 }
+			alpha = { 230,big_fade }
+		}
+		velocity = { 0.3 0 }
+		rotation = { spin_fast 360 }
+	}
+
+	# rising spirals
+	subsystem = {
+		max_amount = 12
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 2.5 2 }
+		sphere_emitter_pitch = { 0 0 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/spellvfx_spiral.dds"
+		}
+		position = { x = 0 y = 1.5 z = 0 }
+		start = 0.2
+		duration = 2
+		emission = { 4 }
+		velocity_pitch = { 90 8 }
+		velocity_yaw = { 0 180 }
+		life = { 2.5 0.5 }
+		size = { 2.2,rise_grow 0.4 }
+		color = {
+			r = { 170 }
+			g = { 70 }
+			b = { 245 }
+			alpha = { 220,fade_io }
+		}
+		velocity = { 3 0.8 }
+		rotation = { spin_fast 360 }
+	}
+
+	# sparkles
+	subsystem = {
+		max_amount = 60
+		sort = "depth"
+		emitter_type = "sphere"
+		sphere_emitter_radius = { 3 2.8 }
+		sphere_emitter_pitch = { 0 0 }
+		sphere_emitter_yaw = { 0 180 }
+		texture = {
+			shader = "ParticleAdditive"
+			file = "gfx/particles/gradient_circle2.dds"
+		}
+		position = { x = 0 y = 0.8 z = 0 }
+		start = 0
+		duration = 2.5
+		emission = { 20 }
+		velocity_pitch = { 90 15 }
+		velocity_yaw = { 0 180 }
+		life = { 1.8 0.6 }
+		size = { 0.25 0.08 }
+		color = {
+			r = { 215 }
+			g = { 140 }
+			b = { 255 }
+			alpha = { 220,fade_io }
+		}
+		velocity = { 2 0.8 }
+	}
+
+	# spin: rotation = 360 * (0..8) over 4 s of each particle's life = two turns per second
+	animation = {
+		time = "life_abs"
+		name = "spin_fast"
+		start = 0
+		duration = 4
+		repeat = yes
+		op = "MUL"
+		minValue = 0
+		maxValue = 8
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	# big spiral: fade in, hold, fade out
+	animation = {
+		time = "life"
+		name = "big_fade"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.2 1
+			0.75 1
+			1 0
+		}
+	}
+
+	# big spiral: grows in, then slowly swells
+	animation = {
+		time = "life"
+		name = "big_pulse"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0.4
+		maxValue = 1.15
+		curve = {
+			0 0
+			0.25 0.8
+			1 1
+		}
+	}
+
+	# rising spirals grow as they float up
+	animation = {
+		time = "life"
+		name = "rise_grow"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0.6
+		maxValue = 1.6
+		curve = {
+			0 0
+			1 1
+		}
+	}
+
+	animation = {
+		time = "life"
+		name = "fade_io"
+		start = 0
+		duration = 1
+		op = "MUL"
+		minValue = 0
+		maxValue = 1
+		curve = {
+			0 0
+			0.2 1
+			0.7 1
+			1 0
+		}
+	}
+}

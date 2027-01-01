@@ -1,0 +1,42 @@
+# One invisible mesh: the particle has all meteors, and there is a sound for each impact.
+# Player casts: impact sounds always audible.
+entity = {
+	name = "spell_meteor_swarm_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_meteor_swarm" keep_particle = yes }
+		event = { time = 0.70 sound = { soundeffect = "spellvfx_barrage_02" } }  # meteor 1 impact
+		event = { time = 0.87 sound = { soundeffect = "spellvfx_barrage_03" } }  # meteor 2 impact
+		event = { time = 1.01 sound = { soundeffect = "spellvfx_barrage_01" } }  # meteor 3 impact
+		event = { time = 1.16 sound = { soundeffect = "spellvfx_barrage_03" } }  # meteor 4 impact
+		event = { time = 1.33 sound = { soundeffect = "spellvfx_barrage_02" } }  # meteor 5 impact
+		event = { time = 1.42 sound = { soundeffect = "spellvfx_barrage_01" } }  # meteor 6 impact
+		event = { time = 1.60 sound = { soundeffect = "spellvfx_barrage_03" } }  # meteor 7 impact
+		event = { time = 1.78 sound = { soundeffect = "spellvfx_barrage_01" } }  # meteor 8 impact
+		event = { time = 1.95 sound = { soundeffect = "spellvfx_barrage_02" } }  # meteor 9 impact
+		event = { time = 2.11 sound = { soundeffect = "spellvfx_barrage_03" } }  # meteor 10 impact
+		event = { time = 2.32 sound = { soundeffect = "spellvfx_barrage_01" } }  # meteor 11 impact
+		event = { time = 2.58 sound = { soundeffect = "spellvfx_barrage_02" } }  # meteor 12 impact
+	}
+}
+
+# AI casts: 3D impact sounds, only audible when zoomed in close (spellvfx_sounds.asset).
+entity = {
+	name = "spell_meteor_swarm_ai_entity"
+	pdxmesh = "empty_mesh"
+	state = { name = "idle"
+		event = { time = 0 particle = "spell_meteor_swarm" keep_particle = yes }
+		event = { time = 0.70 sound = { soundeffect = "spellvfx_barrage_02_3d" } }  # meteor 1 impact
+		event = { time = 0.87 sound = { soundeffect = "spellvfx_barrage_03_3d" } }  # meteor 2 impact
+		event = { time = 1.01 sound = { soundeffect = "spellvfx_barrage_01_3d" } }  # meteor 3 impact
+		event = { time = 1.16 sound = { soundeffect = "spellvfx_barrage_03_3d" } }  # meteor 4 impact
+		event = { time = 1.33 sound = { soundeffect = "spellvfx_barrage_02_3d" } }  # meteor 5 impact
+		event = { time = 1.42 sound = { soundeffect = "spellvfx_barrage_01_3d" } }  # meteor 6 impact
+		event = { time = 1.60 sound = { soundeffect = "spellvfx_barrage_03_3d" } }  # meteor 7 impact
+		event = { time = 1.78 sound = { soundeffect = "spellvfx_barrage_01_3d" } }  # meteor 8 impact
+		event = { time = 1.95 sound = { soundeffect = "spellvfx_barrage_02_3d" } }  # meteor 9 impact
+		event = { time = 2.11 sound = { soundeffect = "spellvfx_barrage_03_3d" } }  # meteor 10 impact
+		event = { time = 2.32 sound = { soundeffect = "spellvfx_barrage_01_3d" } }  # meteor 11 impact
+		event = { time = 2.58 sound = { soundeffect = "spellvfx_barrage_02_3d" } }  # meteor 12 impact
+	}
+}

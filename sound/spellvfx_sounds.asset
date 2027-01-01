@@ -1,0 +1,120 @@
+# Spell VFX sounds. `sound = sfx_siege_barrage_0X` are vanilla's own definitions
+# (sound/battle/siege/siege_combat_sounds.asset), so no .wav ships with this mod.
+# Vanilla's sfx_siege_barrage picks randomly from barrage 01/02/03; these each play one fixed file.
+
+# Fireball impact
+soundeffect = {
+	name = spellvfx_fireball_impact
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_03
+	}
+	is3d = no
+	max_audible = 2
+	max_audible_behaviour = fail
+	volume = 0.6
+}
+
+# Meteor swarm impacts.
+# 12 impacts land within ~2 s, so up to 4 of each may overlap; quieter than the single fireball.
+soundeffect = {
+	name = spellvfx_barrage_01
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_01
+	}
+	is3d = no
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
+
+soundeffect = {
+	name = spellvfx_barrage_02
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_02
+	}
+	is3d = no
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
+
+soundeffect = {
+	name = spellvfx_barrage_03
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_03
+	}
+	is3d = no
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
+
+# ---------------------------------------------------------------------------------------------------
+# AI casts: same sounds, but 3D with a short falloff -> only audible when the camera is zoomed in close
+# to the strike (the player's own casts use the non-3D versions above and are always audible).
+# Syntax as in HOI4 sound/falloff.asset (EU4 has the same engine code: SSoundFalloffReader /
+# CAudioSoundEffectFalloff). Volume = 1 at <= min_distance, 0 at >= max_distance (linear), where the
+# distance is camera -> sound with the height difference scaled by height_scale.
+# EU4 camera height is 50 (max zoom-in) .. 3000. Raise max_distance to hear AI casts from further out.
+falloff = {
+	name = spellvfx_zoomed_in
+	min_distance = 40.0
+	max_distance = 160.0
+	height_scale = 0.6
+}
+
+soundeffect = {
+	name = spellvfx_fireball_impact_3d
+	falloff = spellvfx_zoomed_in
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_03
+	}
+	is3d = yes
+	max_audible = 2
+	max_audible_behaviour = fail
+	volume = 0.6
+}
+
+soundeffect = {
+	name = spellvfx_barrage_01_3d
+	falloff = spellvfx_zoomed_in
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_01
+	}
+	is3d = yes
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
+
+soundeffect = {
+	name = spellvfx_barrage_02_3d
+	falloff = spellvfx_zoomed_in
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_02
+	}
+	is3d = yes
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
+
+soundeffect = {
+	name = spellvfx_barrage_03_3d
+	falloff = spellvfx_zoomed_in
+	loop = no
+	sounds = {
+		sound = sfx_siege_barrage_03
+	}
+	is3d = yes
+	max_audible = 4
+	max_audible_behaviour = fail
+	volume = 0.45
+}
