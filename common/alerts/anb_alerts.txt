@@ -1,0 +1,40 @@
+# The conditions are those of Anbennar's button vampire_spread_action in common/custom_gui/countrydiplomacyview.txt
+anb_can_spread_vampires = {
+	category = low
+	trigger = {
+		has_estate = estate_vampires
+		NOT = { has_country_modifier = vamp_spread_cooldown }
+		has_estate_privilege = estate_vampires_law_state_collusion_masquerade
+		estate_influence = {
+			estate = estate_vampires
+			influence = 60
+		}
+		estate_territory = {
+			estate = estate_vampires
+			territory = 2
+		}
+	}
+	# ROOT is the other country, FROM the player
+	target = {
+		FROM = {
+			has_spy_network_in = {
+				who = ROOT
+				value = 50
+			}
+		}
+		NOT = { has_estate = estate_vampires }
+		if = {
+			limit = { ai = yes }
+			OR = {
+				culture_is_human = yes
+				culture_is_half_elven = yes
+			}
+		}
+		capital_scope = {
+			OR = {
+				continent = europe
+				range = FROM
+			}
+		}
+	}
+}

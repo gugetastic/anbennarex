@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_alert_anb_can_spread_vampires"
+		texturefile = "gfx//interface//alert_anb_can_spread_vampires.dds"
+		alwaystransparent = yes
+	}
+}

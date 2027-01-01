@@ -1,0 +1,3 @@
+﻿l_english:
+ anb_can_spread_vampires_instant:0 "§YCan Spread Vampires§!"
+ anb_can_spread_vampires_delayed:0 "Our spy network is strong enough to spread Vampires to:\n$LIST$\n\nClick to open the diplomacy view of the next country."

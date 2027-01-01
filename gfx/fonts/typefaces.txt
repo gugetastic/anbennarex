@@ -1,0 +1,61 @@
+# The fonts of eu4ex with EB Garamond in place of its Garamond, and with the letters of Anbennar. The typefaces.txt of eu4ex
+# explains the format.
+
+font arial          ArialMT.ttf
+font arial_bold     Arial-BoldMT.ttf
+font gothic         CenturyGothicPaneuropeanBold.ttf   arial_bold
+font garamond_text  GaramondPremrPro-SmbdCapt.otf      arial_bold   # drawn for small sizes, up to 20
+font garamond       GaramondPremrPro-MedSubh.otf       garamond_text arial_bold
+font trajan_3       TrajanPro3-Bold.otf                garamond_text arial_bold
+font trajan         TrajanPro-Bold.otf                 trajan_3 garamond_text arial_bold
+
+# Anbennar's texts have € † ‡ ‰ ‹ • ™ ¦ © ® where they mean ā ī ō Ē ū Ā Ī Ū ē Ō.
+# Both of these fonts draw them so, the second has nothing else.
+font anb_garamond   EBGaramondAnbennar-Bold.ttf        arial_bold
+font anb_trajan     AnbennarMapLetters-Bold.ttf        trajan trajan_3 arial_bold
+
+title anb_trajan    Trajan Pro
+title trajan        Trajan Pro (eu4ex)
+title gothic        Century Gothic (Stellaris)
+
+system simplified   text  msyh.ttc
+system simplified   map   msyhbd.ttc
+system traditional  text  msjh.ttc
+system traditional  map   msjhbd.ttc
+system japanese     text  YuGothM.ttc
+system japanese     map   YuGothB.ttc
+system korean       text  malgun.ttf
+system korean       map   malgunbd.ttf
+system other        text  simsunb.ttf    # rare Chinese letters
+system other        text  seguisym.ttf   # signs
+
+group text
+vic_18             18  13  anb_garamond  14
+vic_18s            18  13  anb_garamond  14     shadow
+vic_18_grey        18  13  anb_garamond  14     tint A6A6A6
+standard_18        18  13  anb_garamond  14
+standard           18  13  anb_garamond  14
+garamond_16        16  12  anb_garamond  14
+vic_16             14  11  anb_garamond  13
+garamond_16_bold   16  12  anb_garamond  15
+tahoma_20_bold     20  16  anb_garamond  19
+
+group headlines
+vic_22             22  16  anb_garamond  15
+vic_22s            22  16  anb_garamond  16     shadow
+vic_22_bl          22  16  anb_garamond  15
+standard_22        22  16  anb_garamond  15
+garamond_24        24  18  anb_garamond  22
+vic_29             29  21  anb_garamond  22
+vic_29s            29  21  anb_garamond  22     shadow
+vic_36             36  26  anb_garamond  25
+vic_36s            36  26  anb_garamond  26     shadow
+
+group small
+Arial12            14  11  arial         11     crisp
+garamond_14        14  11  arial         11     crisp
+garamond_14_bold   14  11  arial_bold    12     crisp
+
+group map
+Mapfont           100  78  anb_trajan    79    halo
+map_sample         19  15  trajan        15    # in the settings
