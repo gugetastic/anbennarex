@@ -968,3 +968,21 @@ holy_sites = {
 		text = anb_map_mode_infernal_site
 	}
 }
+
+# Countries with a Vampires estate, for those who may use the Vampire Estate Tracker
+vampires = {
+	category = political
+	visible = {
+		has_estate = estate_vampires
+		has_estate_privilege = estate_vampires_law_state_collusion_masquerade
+		NOT = { has_estate_privilege = estate_vampires_organization_vampiric_emigres }
+	}
+	entry = {
+		limit = {
+			continent = europe
+			owner = { has_country_flag = has_vampires_estate }
+		}
+		color = { 150 15 25 }
+		text = anb_map_mode_vampires
+	}
+}
