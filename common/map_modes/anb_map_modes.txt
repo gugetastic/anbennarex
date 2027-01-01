@@ -986,3 +986,33 @@ vampires = {
 		text = anb_map_mode_vampires
 	}
 }
+
+# The Serpentspine from the inside. Everything without a cave is solid rock
+caves = {
+	category = geographical
+	glow_setting = cave_glow
+	cave = {
+		limit = {
+			continent = serpentspine
+			has_terrain = cavern
+		}
+		style = cavern
+	}
+	cave = {
+		limit = {
+			continent = serpentspine
+			has_terrain = dwarven_road
+		}
+		style = road
+	}
+	cave = {
+		limit = {
+			continent = serpentspine
+			OR = { has_terrain = dwarven_hold has_terrain = dwarven_hold_surface }
+		}
+		style = hold
+	}
+	entry = {
+		color = owner
+	}
+}

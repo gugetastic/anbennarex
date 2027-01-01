@@ -187,4 +187,11 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate.lua"
 		noOfFrames = 2
 	}
+
+	spriteType = {
+		name = "GFX_mapmode_caves"
+		texturefile = "gfx//interface//mapmode_anb_caves.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
 }
