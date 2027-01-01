@@ -7,10 +7,10 @@ your game is going to crash if you run this with a different version of [Anbenna
 
 # Feature list
 - encode all Windows-1252 encoded files into UTF-8
-- merge the water shader from eu4ex with the Anbennar water shader
+- fixed shaders so they work with eu4ex
+- png heightmap
 - deleted the workaround and notices for "changed PDX code" when doing construction, e.g. deepening the Capital Hold
-  
-In the future once eu4ex gets more advanced modding capabilities this repo is going to turn into a full-on fork, for now it's only a patch.
+- custom mapmodes
 
 # Installation
 Download repo as zip
