@@ -11,6 +11,8 @@ your game is going to crash if you run this with a different version of [Anbenna
 - png heightmap
 - deleted the workaround and notices for "changed PDX code" when doing construction, e.g. deepening the Capital Hold
 - custom mapmodes
+- custom notifications
+- spell effects for siege spells
 
 # Installation
 Download repo as zip
