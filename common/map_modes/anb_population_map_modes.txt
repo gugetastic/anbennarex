@@ -1,0 +1,1562 @@
+# Where every race of Anbennar lives, one map mode for each
+# The color is the status: red is oppressed, green coexisting, teal integrated, blue the primary race
+
+# Centaur population
+population_centaur = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = centaur_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = centaur_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Dwarven population
+population_dwarven = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarven_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Elven population
+population_elven = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = elven_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = elven_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Gnollish population
+population_gnollish = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnollish_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Gnomish population
+population_gnomish = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = gnomish_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Goblin population
+population_goblin = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = goblin_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = goblin_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Half-elven population
+population_half_elven = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_elven_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Half-orcish population
+population_half_orcish = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = half_orcish_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Halfling population
+population_halfling = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = halfling_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = halfling_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Harimari population
+population_harimari = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = harimari_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harimari_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Harpy population
+population_harpy = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = harpy_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = harpy_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Hobgoblin population
+population_hobgoblin = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hobgoblin_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Human population
+population_human = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = human_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = human_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Kobold population
+population_kobold = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = kobold_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = kobold_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Lizardfolk population
+population_lizardfolk = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = lizardfolk_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Mechanim population
+population_mechanim = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = mechanim_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Ogre population
+population_ogre = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = ogre_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ogre_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Orcish population
+population_orcish = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = orcish_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = orcish_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Ruinborn population
+population_ruinborn = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruinborn_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}
+
+# Troll population
+population_troll = {
+	category = geographical
+	entry = {
+		limit = {
+			has_province_modifier = troll_majority_oppressed
+		}
+		color = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_majority_coexisting
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_majority_integrated
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_majority_primary
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_oppressed_large
+		}
+		color = { 255 173 173 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_coexisting_large
+		}
+		color = { 153 255 153 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_integrated_large
+		}
+		color = { 153 255 248 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_oppressed_small
+		}
+		stripes = { 255 50 50 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_coexisting_small
+		}
+		stripes = { 0 255 0 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		limit = {
+			has_province_modifier = troll_minority_integrated_small
+		}
+		stripes = { 0 255 239 }
+		text = anb_map_mode_population
+	}
+	entry = {
+		text = anb_map_mode_population
+	}
+}

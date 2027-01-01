@@ -1,0 +1,1804 @@
+# The tooltips of common/map_modes
+defined_text = {
+	name = GetAnbDigLevel
+	random = no
+	text = {
+		localisation_key = dig_11
+		trigger = { has_province_modifier = dig_11 }
+	}
+	text = {
+		localisation_key = dig_10
+		trigger = { has_province_modifier = dig_10 }
+	}
+	text = {
+		localisation_key = dig_9
+		trigger = { has_province_modifier = dig_9 }
+	}
+	text = {
+		localisation_key = dig_8
+		trigger = { has_province_modifier = dig_8 }
+	}
+	text = {
+		localisation_key = dig_7
+		trigger = { has_province_modifier = dig_7 }
+	}
+	text = {
+		localisation_key = dig_6
+		trigger = { has_province_modifier = dig_6 }
+	}
+	text = {
+		localisation_key = dig_5
+		trigger = { has_province_modifier = dig_5 }
+	}
+	text = {
+		localisation_key = dig_4
+		trigger = { has_province_modifier = dig_4 }
+	}
+	text = {
+		localisation_key = dig_3
+		trigger = { has_province_modifier = dig_3 }
+	}
+	text = {
+		localisation_key = dig_2
+		trigger = { has_province_modifier = dig_2 }
+	}
+	text = {
+		localisation_key = dig_1
+		trigger = { has_province_modifier = dig_1 }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbHoldCondition
+	random = no
+	text = {
+		localisation_key = ruined_hold
+		trigger = { has_province_modifier = ruined_hold }
+	}
+	text = {
+		localisation_key = partially_ruined_hold
+		trigger = { has_province_modifier = partially_ruined_hold }
+	}
+	text = {
+		localisation_key = damaged_hold
+		trigger = { has_province_modifier = damaged_hold }
+	}
+	text = {
+		localisation_key = infested_hold
+		trigger = { has_province_modifier = infested_hold }
+	}
+	text = {
+		localisation_key = hold_being_restored
+		trigger = { has_province_modifier = hold_being_restored }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbRoad
+	random = no
+	text = {
+		localisation_key = rocket_rail
+		trigger = { has_province_modifier = rocket_rail }
+	}
+	text = {
+		localisation_key = advanced_rail
+		trigger = { has_province_modifier = advanced_rail }
+	}
+	text = {
+		localisation_key = restored_rail
+		trigger = { has_province_modifier = restored_rail }
+	}
+	text = {
+		localisation_key = dwarovar_rail
+		trigger = { has_province_modifier = dwarovar_rail }
+	}
+	text = {
+		localisation_key = krak_krakdhumrod_rail
+		trigger = { has_province_modifier = krak_krakdhumrod_rail }
+	}
+	text = {
+		localisation_key = isobelin_modifier_primitive_subways
+		trigger = { has_province_modifier = isobelin_modifier_primitive_subways }
+	}
+	text = {
+		localisation_key = hyti_magic_trains_on
+		trigger = { has_province_modifier = hyti_magic_trains_on }
+	}
+	text = {
+		localisation_key = gor_vazumbrog_singing_glyphs
+		trigger = { has_province_modifier = gor_vazumbrog_singing_glyphs }
+	}
+	text = {
+		localisation_key = gor_vazumbrog_singing_glyphs_2
+		trigger = { has_province_modifier = gor_vazumbrog_singing_glyphs_2 }
+	}
+	text = {
+		localisation_key = mandate_mt_waters_modifier
+		trigger = { has_province_modifier = mandate_mt_waters_modifier }
+	}
+	text = {
+		localisation_key = giberd_wind_towers
+		trigger = { has_province_modifier = giberd_wind_towers }
+	}
+	text = {
+		localisation_key = gelkalis_enchanted_bridges
+		trigger = { has_province_modifier = gelkalis_enchanted_bridges }
+	}
+	text = {
+		localisation_key = silk_road_alkaline_silk
+		trigger = { has_province_modifier = silk_road_alkaline_silk }
+	}
+	text = {
+		localisation_key = silk_road_silkstone
+		trigger = { has_province_modifier = silk_road_silkstone }
+	}
+	text = {
+		localisation_key = silk_road_liquid_webs
+		trigger = { has_province_modifier = silk_road_liquid_webs }
+	}
+	text = {
+		localisation_key = silk_road_spiderdens
+		trigger = { has_province_modifier = silk_road_spiderdens }
+	}
+	text = {
+		localisation_key = konolkhatep_ahaadmmoton
+		trigger = { has_province_modifier = konolkhatep_ahaadmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_rrammoton
+		trigger = { has_province_modifier = konolkhatep_rrammoton }
+	}
+	text = {
+		localisation_key = konolkhatep_yaikmmoton
+		trigger = { has_province_modifier = konolkhatep_yaikmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_xhurmmoton
+		trigger = { has_province_modifier = konolkhatep_xhurmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_igraxmmoton
+		trigger = { has_province_modifier = konolkhatep_igraxmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_udzalmmoton
+		trigger = { has_province_modifier = konolkhatep_udzalmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_izermmoton
+		trigger = { has_province_modifier = konolkhatep_izermmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_zuraxhmmoton
+		trigger = { has_province_modifier = konolkhatep_zuraxhmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_agtmmoton
+		trigger = { has_province_modifier = konolkhatep_agtmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_manmmoton
+		trigger = { has_province_modifier = konolkhatep_manmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_tzazikmmoton
+		trigger = { has_province_modifier = konolkhatep_tzazikmmoton }
+	}
+	text = {
+		localisation_key = konolkhatep_ozhxummoton
+		trigger = { has_province_modifier = konolkhatep_ozhxummoton }
+	}
+	text = {
+		localisation_key = konolkhatep_ahaadmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_ahaadmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_rrammoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_rrammoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_yaikmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_yaikmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_xhurmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_xhurmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_igraxmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_igraxmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_udzalmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_udzalmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_izermmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_izermmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_zuraxhmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_zuraxhmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_agtmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_agtmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_manmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_manmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_tzazikmmoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_tzazikmmoton_upgraded }
+	}
+	text = {
+		localisation_key = konolkhatep_ozhxummoton_upgraded
+		trigger = { has_province_modifier = konolkhatep_ozhxummoton_upgraded }
+	}
+	text = {
+		localisation_key = buried_pathways
+		trigger = { has_province_modifier = buried_pathways }
+	}
+	text = {
+		localisation_key = federation_triunic_road
+		trigger = { has_province_modifier = federation_triunic_road }
+	}
+	text = {
+		localisation_key = golden_highway
+		trigger = { has_province_modifier = golden_highway }
+	}
+	text = {
+		localisation_key = golden_highway_v2
+		trigger = { has_province_modifier = golden_highway_v2 }
+	}
+	text = {
+		localisation_key = malacnar_ynn
+		trigger = { has_province_modifier = malacnar_ynn }
+	}
+	text = {
+		localisation_key = castanor_dragon_road
+		trigger = { has_province_modifier = castanor_dragon_road }
+	}
+	text = {
+		localisation_key = castanor_legionway
+		trigger = { has_province_modifier = castanor_legionway }
+	}
+	text = {
+		localisation_key = R51_pilgrims_road
+		trigger = { has_province_modifier = R51_pilgrims_road }
+	}
+	text = {
+		localisation_key = krak_basic_road
+		trigger = { has_province_modifier = krak_basic_road }
+	}
+	text = {
+		localisation_key = krak_nortumrod_road
+		trigger = { has_province_modifier = krak_nortumrod_road }
+	}
+	text = {
+		localisation_key = lodhum_road
+		trigger = { has_province_modifier = lodhum_road }
+	}
+	text = {
+		localisation_key = ravenmarch_swamp_road
+		trigger = { has_province_modifier = ravenmarch_swamp_road }
+	}
+	text = {
+		localisation_key = zansap_bronze_road_complete
+		trigger = { has_province_modifier = zansap_bronze_road_complete }
+	}
+	text = {
+		localisation_key = pasiragha_mod_pilgrim_path
+		trigger = { has_province_modifier = pasiragha_mod_pilgrim_path }
+	}
+	text = {
+		localisation_key = pasiragha_mod_debate_road
+		trigger = { has_province_modifier = pasiragha_mod_debate_road }
+	}
+	text = {
+		localisation_key = pasiragha_mod_though_highway
+		trigger = { has_province_modifier = pasiragha_mod_though_highway }
+	}
+	text = {
+		localisation_key = L36_lovers_road
+		trigger = { has_province_modifier = L36_lovers_road }
+	}
+	text = {
+		localisation_key = G79_dominant_trade_route_of_taychend
+		trigger = { has_province_modifier = G79_dominant_trade_route_of_taychend }
+	}
+	text = {
+		localisation_key = G64_paved_new_loop
+		trigger = { has_province_modifier = G64_paved_new_loop }
+	}
+	text = {
+		localisation_key = A24_the_high_way
+		trigger = { has_province_modifier = A24_the_high_way }
+	}
+	text = {
+		localisation_key = H51_rudmens_route_level_1
+		trigger = { has_province_modifier = H51_rudmens_route_level_1 }
+	}
+	text = {
+		localisation_key = H51_rudmens_route_level_2
+		trigger = { has_province_modifier = H51_rudmens_route_level_2 }
+	}
+	text = {
+		localisation_key = H51_rudmens_route_level_3
+		trigger = { has_province_modifier = H51_rudmens_route_level_3 }
+	}
+	text = {
+		localisation_key = H51_rudmens_route_level_4
+		trigger = { has_province_modifier = H51_rudmens_route_level_4 }
+	}
+	text = {
+		localisation_key = isobelin_modifier_jayek_bridge
+		trigger = { has_province_modifier = isobelin_modifier_jayek_bridge }
+	}
+	text = {
+		localisation_key = G57_amdrivos
+		trigger = { has_province_modifier = G57_amdrivos }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbHolySite
+	random = no
+	text = {
+		localisation_key = fangaulan_pantheon_bixanrit_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_bogorr_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_bogorr_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_gamyi_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_gamyi_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_junansuar_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_junansuar_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_kunolo_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_kunolo_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_rostgrax_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_sirik_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_sirik_holy_site_active }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_zitarr_holy_site_active
+		trigger = { has_province_modifier = fangaulan_pantheon_zitarr_holy_site_active }
+	}
+	text = {
+		localisation_key = pantheonway_temple
+		trigger = { has_province_modifier = pantheonway_temple }
+	}
+	text = {
+		localisation_key = highest_moon
+		trigger = { has_province_modifier = highest_moon }
+	}
+	text = {
+		localisation_key = adeanscour
+		trigger = { has_province_modifier = adeanscour }
+	}
+	text = {
+		localisation_key = temple_ara
+		trigger = { has_province_modifier = temple_ara }
+	}
+	text = {
+		localisation_key = grand_begga
+		trigger = { has_province_modifier = grand_begga }
+	}
+	text = {
+		localisation_key = minara_bosom
+		trigger = { has_province_modifier = minara_bosom }
+	}
+	text = {
+		localisation_key = aldtempel
+		trigger = { has_province_modifier = aldtempel }
+	}
+	text = {
+		localisation_key = mothers_sanctuary
+		trigger = { has_province_modifier = mothers_sanctuary }
+	}
+	text = {
+		localisation_key = ryala_temple
+		trigger = { has_province_modifier = ryala_temple }
+	}
+	text = {
+		localisation_key = necropolis_minor
+		trigger = { has_province_modifier = necropolis_minor }
+	}
+	text = {
+		localisation_key = to_munas
+		trigger = { has_province_modifier = to_munas }
+	}
+	text = {
+		localisation_key = hall_shadowdancer
+		trigger = { has_province_modifier = hall_shadowdancer }
+	}
+	text = {
+		localisation_key = dorum_odir_temple
+		trigger = { has_province_modifier = dorum_odir_temple }
+	}
+	text = {
+		localisation_key = skaldol_temple
+		trigger = { has_province_modifier = skaldol_temple }
+	}
+	text = {
+		localisation_key = muatlaqua_sacred_site_greater
+		trigger = { has_province_modifier = muatlaqua_sacred_site_greater }
+	}
+	text = {
+		localisation_key = muatlaqua_sacred_site_lesser
+		trigger = { has_province_modifier = muatlaqua_sacred_site_lesser }
+	}
+	text = {
+		localisation_key = quahopilo_sacred_site_greater
+		trigger = { has_province_modifier = quahopilo_sacred_site_greater }
+	}
+	text = {
+		localisation_key = quahopilo_sacred_site_lesser
+		trigger = { has_province_modifier = quahopilo_sacred_site_lesser }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_bixanrit_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_bogorr_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_bogorr_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_gamyi_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_gamyi_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_junansuar_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_junansuar_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_kunolo_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_kunolo_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_rostgrax_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_sirik_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_sirik_holy_site_inactive }
+	}
+	text = {
+		localisation_key = fangaulan_pantheon_zitarr_holy_site_inactive
+		trigger = { has_province_modifier = fangaulan_pantheon_zitarr_holy_site_inactive }
+	}
+	text = {
+		localisation_key = pantheonway_temple_inactive
+		trigger = { has_province_modifier = pantheonway_temple_inactive }
+	}
+	text = {
+		localisation_key = highest_moon_inactive
+		trigger = { has_province_modifier = highest_moon_inactive }
+	}
+	text = {
+		localisation_key = adeanscour_inactive
+		trigger = { has_province_modifier = adeanscour_inactive }
+	}
+	text = {
+		localisation_key = temple_ara_inactive
+		trigger = { has_province_modifier = temple_ara_inactive }
+	}
+	text = {
+		localisation_key = grand_begga_inactive
+		trigger = { has_province_modifier = grand_begga_inactive }
+	}
+	text = {
+		localisation_key = minara_bosom_inactive
+		trigger = { has_province_modifier = minara_bosom_inactive }
+	}
+	text = {
+		localisation_key = aldtempel_inactive
+		trigger = { has_province_modifier = aldtempel_inactive }
+	}
+	text = {
+		localisation_key = mothers_sanctuary_inactive
+		trigger = { has_province_modifier = mothers_sanctuary_inactive }
+	}
+	text = {
+		localisation_key = ryala_temple_inactive
+		trigger = { has_province_modifier = ryala_temple_inactive }
+	}
+	text = {
+		localisation_key = necropolis_minor_inactive
+		trigger = { has_province_modifier = necropolis_minor_inactive }
+	}
+	text = {
+		localisation_key = to_munas_inactive
+		trigger = { has_province_modifier = to_munas_inactive }
+	}
+	text = {
+		localisation_key = hall_shadowdancer_inactive
+		trigger = { has_province_modifier = hall_shadowdancer_inactive }
+	}
+	text = {
+		localisation_key = dorum_odir_temple_inactive
+		trigger = { has_province_modifier = dorum_odir_temple_inactive }
+	}
+	text = {
+		localisation_key = skaldol_temple_inactive
+		trigger = { has_province_modifier = skaldol_temple_inactive }
+	}
+	text = {
+		localisation_key = muatlaqua_sacred_site_greater_inactive
+		trigger = { has_province_modifier = muatlaqua_sacred_site_greater_inactive }
+	}
+	text = {
+		localisation_key = muatlaqua_sacred_site_lesser_inactive
+		trigger = { has_province_modifier = muatlaqua_sacred_site_lesser_inactive }
+	}
+	text = {
+		localisation_key = quahopilo_sacred_site_greater_inactive
+		trigger = { has_province_modifier = quahopilo_sacred_site_greater_inactive }
+	}
+	text = {
+		localisation_key = quahopilo_sacred_site_lesser_inactive
+		trigger = { has_province_modifier = quahopilo_sacred_site_lesser_inactive }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbInfernalSite
+	random = no
+	text = {
+		localisation_key = IC_canturian_temple
+		trigger = { has_province_modifier = IC_canturian_temple }
+	}
+	text = {
+		localisation_key = IC_forsara_temple
+		trigger = { has_province_modifier = IC_forsara_temple }
+	}
+	text = {
+		localisation_key = IC_hedine_temple
+		trigger = { has_province_modifier = IC_hedine_temple }
+	}
+	text = {
+		localisation_key = IC_ibberal_temple
+		trigger = { has_province_modifier = IC_ibberal_temple }
+	}
+	text = {
+		localisation_key = IC_ildran_temple
+		trigger = { has_province_modifier = IC_ildran_temple }
+	}
+	text = {
+		localisation_key = IC_kazraiel_temple
+		trigger = { has_province_modifier = IC_kazraiel_temple }
+	}
+	text = {
+		localisation_key = IC_mesner_temple
+		trigger = { has_province_modifier = IC_mesner_temple }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopCentaur
+	random = no
+	text = {
+		localisation_key = centaur_majority_primary
+		trigger = { has_province_modifier = centaur_majority_primary }
+	}
+	text = {
+		localisation_key = centaur_majority_integrated
+		trigger = { has_province_modifier = centaur_majority_integrated }
+	}
+	text = {
+		localisation_key = centaur_majority_coexisting
+		trigger = { has_province_modifier = centaur_majority_coexisting }
+	}
+	text = {
+		localisation_key = centaur_majority_oppressed
+		trigger = { has_province_modifier = centaur_majority_oppressed }
+	}
+	text = {
+		localisation_key = centaur_minority_integrated_large
+		trigger = { has_province_modifier = centaur_minority_integrated_large }
+	}
+	text = {
+		localisation_key = centaur_minority_coexisting_large
+		trigger = { has_province_modifier = centaur_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = centaur_minority_oppressed_large
+		trigger = { has_province_modifier = centaur_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = centaur_minority_integrated_small
+		trigger = { has_province_modifier = centaur_minority_integrated_small }
+	}
+	text = {
+		localisation_key = centaur_minority_coexisting_small
+		trigger = { has_province_modifier = centaur_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = centaur_minority_oppressed_small
+		trigger = { has_province_modifier = centaur_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineCentaur
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_centaur
+		trigger = { OR = { has_province_modifier = centaur_majority_primary has_province_modifier = centaur_majority_integrated has_province_modifier = centaur_majority_coexisting has_province_modifier = centaur_majority_oppressed has_province_modifier = centaur_minority_integrated_large has_province_modifier = centaur_minority_coexisting_large has_province_modifier = centaur_minority_oppressed_large has_province_modifier = centaur_minority_integrated_small has_province_modifier = centaur_minority_coexisting_small has_province_modifier = centaur_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopDwarven
+	random = no
+	text = {
+		localisation_key = dwarven_majority_primary
+		trigger = { has_province_modifier = dwarven_majority_primary }
+	}
+	text = {
+		localisation_key = dwarven_majority_integrated
+		trigger = { has_province_modifier = dwarven_majority_integrated }
+	}
+	text = {
+		localisation_key = dwarven_majority_coexisting
+		trigger = { has_province_modifier = dwarven_majority_coexisting }
+	}
+	text = {
+		localisation_key = dwarven_majority_oppressed
+		trigger = { has_province_modifier = dwarven_majority_oppressed }
+	}
+	text = {
+		localisation_key = dwarven_minority_integrated_large
+		trigger = { has_province_modifier = dwarven_minority_integrated_large }
+	}
+	text = {
+		localisation_key = dwarven_minority_coexisting_large
+		trigger = { has_province_modifier = dwarven_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = dwarven_minority_oppressed_large
+		trigger = { has_province_modifier = dwarven_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = dwarven_minority_integrated_small
+		trigger = { has_province_modifier = dwarven_minority_integrated_small }
+	}
+	text = {
+		localisation_key = dwarven_minority_coexisting_small
+		trigger = { has_province_modifier = dwarven_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = dwarven_minority_oppressed_small
+		trigger = { has_province_modifier = dwarven_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineDwarven
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_dwarven
+		trigger = { OR = { has_province_modifier = dwarven_majority_primary has_province_modifier = dwarven_majority_integrated has_province_modifier = dwarven_majority_coexisting has_province_modifier = dwarven_majority_oppressed has_province_modifier = dwarven_minority_integrated_large has_province_modifier = dwarven_minority_coexisting_large has_province_modifier = dwarven_minority_oppressed_large has_province_modifier = dwarven_minority_integrated_small has_province_modifier = dwarven_minority_coexisting_small has_province_modifier = dwarven_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopElven
+	random = no
+	text = {
+		localisation_key = elven_majority_primary
+		trigger = { has_province_modifier = elven_majority_primary }
+	}
+	text = {
+		localisation_key = elven_majority_integrated
+		trigger = { has_province_modifier = elven_majority_integrated }
+	}
+	text = {
+		localisation_key = elven_majority_coexisting
+		trigger = { has_province_modifier = elven_majority_coexisting }
+	}
+	text = {
+		localisation_key = elven_majority_oppressed
+		trigger = { has_province_modifier = elven_majority_oppressed }
+	}
+	text = {
+		localisation_key = elven_minority_integrated_large
+		trigger = { has_province_modifier = elven_minority_integrated_large }
+	}
+	text = {
+		localisation_key = elven_minority_coexisting_large
+		trigger = { has_province_modifier = elven_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = elven_minority_oppressed_large
+		trigger = { has_province_modifier = elven_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = elven_minority_integrated_small
+		trigger = { has_province_modifier = elven_minority_integrated_small }
+	}
+	text = {
+		localisation_key = elven_minority_coexisting_small
+		trigger = { has_province_modifier = elven_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = elven_minority_oppressed_small
+		trigger = { has_province_modifier = elven_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineElven
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_elven
+		trigger = { OR = { has_province_modifier = elven_majority_primary has_province_modifier = elven_majority_integrated has_province_modifier = elven_majority_coexisting has_province_modifier = elven_majority_oppressed has_province_modifier = elven_minority_integrated_large has_province_modifier = elven_minority_coexisting_large has_province_modifier = elven_minority_oppressed_large has_province_modifier = elven_minority_integrated_small has_province_modifier = elven_minority_coexisting_small has_province_modifier = elven_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopGnollish
+	random = no
+	text = {
+		localisation_key = gnollish_majority_primary
+		trigger = { has_province_modifier = gnollish_majority_primary }
+	}
+	text = {
+		localisation_key = gnollish_majority_integrated
+		trigger = { has_province_modifier = gnollish_majority_integrated }
+	}
+	text = {
+		localisation_key = gnollish_majority_coexisting
+		trigger = { has_province_modifier = gnollish_majority_coexisting }
+	}
+	text = {
+		localisation_key = gnollish_majority_oppressed
+		trigger = { has_province_modifier = gnollish_majority_oppressed }
+	}
+	text = {
+		localisation_key = gnollish_minority_integrated_large
+		trigger = { has_province_modifier = gnollish_minority_integrated_large }
+	}
+	text = {
+		localisation_key = gnollish_minority_coexisting_large
+		trigger = { has_province_modifier = gnollish_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = gnollish_minority_oppressed_large
+		trigger = { has_province_modifier = gnollish_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = gnollish_minority_integrated_small
+		trigger = { has_province_modifier = gnollish_minority_integrated_small }
+	}
+	text = {
+		localisation_key = gnollish_minority_coexisting_small
+		trigger = { has_province_modifier = gnollish_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = gnollish_minority_oppressed_small
+		trigger = { has_province_modifier = gnollish_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineGnollish
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_gnollish
+		trigger = { OR = { has_province_modifier = gnollish_majority_primary has_province_modifier = gnollish_majority_integrated has_province_modifier = gnollish_majority_coexisting has_province_modifier = gnollish_majority_oppressed has_province_modifier = gnollish_minority_integrated_large has_province_modifier = gnollish_minority_coexisting_large has_province_modifier = gnollish_minority_oppressed_large has_province_modifier = gnollish_minority_integrated_small has_province_modifier = gnollish_minority_coexisting_small has_province_modifier = gnollish_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopGnomish
+	random = no
+	text = {
+		localisation_key = gnomish_majority_primary
+		trigger = { has_province_modifier = gnomish_majority_primary }
+	}
+	text = {
+		localisation_key = gnomish_majority_integrated
+		trigger = { has_province_modifier = gnomish_majority_integrated }
+	}
+	text = {
+		localisation_key = gnomish_majority_coexisting
+		trigger = { has_province_modifier = gnomish_majority_coexisting }
+	}
+	text = {
+		localisation_key = gnomish_majority_oppressed
+		trigger = { has_province_modifier = gnomish_majority_oppressed }
+	}
+	text = {
+		localisation_key = gnomish_minority_integrated_large
+		trigger = { has_province_modifier = gnomish_minority_integrated_large }
+	}
+	text = {
+		localisation_key = gnomish_minority_coexisting_large
+		trigger = { has_province_modifier = gnomish_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = gnomish_minority_oppressed_large
+		trigger = { has_province_modifier = gnomish_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = gnomish_minority_integrated_small
+		trigger = { has_province_modifier = gnomish_minority_integrated_small }
+	}
+	text = {
+		localisation_key = gnomish_minority_coexisting_small
+		trigger = { has_province_modifier = gnomish_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = gnomish_minority_oppressed_small
+		trigger = { has_province_modifier = gnomish_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineGnomish
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_gnomish
+		trigger = { OR = { has_province_modifier = gnomish_majority_primary has_province_modifier = gnomish_majority_integrated has_province_modifier = gnomish_majority_coexisting has_province_modifier = gnomish_majority_oppressed has_province_modifier = gnomish_minority_integrated_large has_province_modifier = gnomish_minority_coexisting_large has_province_modifier = gnomish_minority_oppressed_large has_province_modifier = gnomish_minority_integrated_small has_province_modifier = gnomish_minority_coexisting_small has_province_modifier = gnomish_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopGoblin
+	random = no
+	text = {
+		localisation_key = goblin_majority_primary
+		trigger = { has_province_modifier = goblin_majority_primary }
+	}
+	text = {
+		localisation_key = goblin_majority_integrated
+		trigger = { has_province_modifier = goblin_majority_integrated }
+	}
+	text = {
+		localisation_key = goblin_majority_coexisting
+		trigger = { has_province_modifier = goblin_majority_coexisting }
+	}
+	text = {
+		localisation_key = goblin_majority_oppressed
+		trigger = { has_province_modifier = goblin_majority_oppressed }
+	}
+	text = {
+		localisation_key = goblin_minority_integrated_large
+		trigger = { has_province_modifier = goblin_minority_integrated_large }
+	}
+	text = {
+		localisation_key = goblin_minority_coexisting_large
+		trigger = { has_province_modifier = goblin_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = goblin_minority_oppressed_large
+		trigger = { has_province_modifier = goblin_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = goblin_minority_integrated_small
+		trigger = { has_province_modifier = goblin_minority_integrated_small }
+	}
+	text = {
+		localisation_key = goblin_minority_coexisting_small
+		trigger = { has_province_modifier = goblin_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = goblin_minority_oppressed_small
+		trigger = { has_province_modifier = goblin_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineGoblin
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_goblin
+		trigger = { OR = { has_province_modifier = goblin_majority_primary has_province_modifier = goblin_majority_integrated has_province_modifier = goblin_majority_coexisting has_province_modifier = goblin_majority_oppressed has_province_modifier = goblin_minority_integrated_large has_province_modifier = goblin_minority_coexisting_large has_province_modifier = goblin_minority_oppressed_large has_province_modifier = goblin_minority_integrated_small has_province_modifier = goblin_minority_coexisting_small has_province_modifier = goblin_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHalfElven
+	random = no
+	text = {
+		localisation_key = half_elven_majority_primary
+		trigger = { has_province_modifier = half_elven_majority_primary }
+	}
+	text = {
+		localisation_key = half_elven_majority_integrated
+		trigger = { has_province_modifier = half_elven_majority_integrated }
+	}
+	text = {
+		localisation_key = half_elven_majority_coexisting
+		trigger = { has_province_modifier = half_elven_majority_coexisting }
+	}
+	text = {
+		localisation_key = half_elven_majority_oppressed
+		trigger = { has_province_modifier = half_elven_majority_oppressed }
+	}
+	text = {
+		localisation_key = half_elven_minority_integrated_large
+		trigger = { has_province_modifier = half_elven_minority_integrated_large }
+	}
+	text = {
+		localisation_key = half_elven_minority_coexisting_large
+		trigger = { has_province_modifier = half_elven_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = half_elven_minority_oppressed_large
+		trigger = { has_province_modifier = half_elven_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = half_elven_minority_integrated_small
+		trigger = { has_province_modifier = half_elven_minority_integrated_small }
+	}
+	text = {
+		localisation_key = half_elven_minority_coexisting_small
+		trigger = { has_province_modifier = half_elven_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = half_elven_minority_oppressed_small
+		trigger = { has_province_modifier = half_elven_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHalfElven
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_half_elven
+		trigger = { OR = { has_province_modifier = half_elven_majority_primary has_province_modifier = half_elven_majority_integrated has_province_modifier = half_elven_majority_coexisting has_province_modifier = half_elven_majority_oppressed has_province_modifier = half_elven_minority_integrated_large has_province_modifier = half_elven_minority_coexisting_large has_province_modifier = half_elven_minority_oppressed_large has_province_modifier = half_elven_minority_integrated_small has_province_modifier = half_elven_minority_coexisting_small has_province_modifier = half_elven_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHalfOrcish
+	random = no
+	text = {
+		localisation_key = half_orcish_majority_primary
+		trigger = { has_province_modifier = half_orcish_majority_primary }
+	}
+	text = {
+		localisation_key = half_orcish_majority_integrated
+		trigger = { has_province_modifier = half_orcish_majority_integrated }
+	}
+	text = {
+		localisation_key = half_orcish_majority_coexisting
+		trigger = { has_province_modifier = half_orcish_majority_coexisting }
+	}
+	text = {
+		localisation_key = half_orcish_majority_oppressed
+		trigger = { has_province_modifier = half_orcish_majority_oppressed }
+	}
+	text = {
+		localisation_key = half_orcish_minority_integrated_large
+		trigger = { has_province_modifier = half_orcish_minority_integrated_large }
+	}
+	text = {
+		localisation_key = half_orcish_minority_coexisting_large
+		trigger = { has_province_modifier = half_orcish_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = half_orcish_minority_oppressed_large
+		trigger = { has_province_modifier = half_orcish_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = half_orcish_minority_integrated_small
+		trigger = { has_province_modifier = half_orcish_minority_integrated_small }
+	}
+	text = {
+		localisation_key = half_orcish_minority_coexisting_small
+		trigger = { has_province_modifier = half_orcish_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = half_orcish_minority_oppressed_small
+		trigger = { has_province_modifier = half_orcish_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHalfOrcish
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_half_orcish
+		trigger = { OR = { has_province_modifier = half_orcish_majority_primary has_province_modifier = half_orcish_majority_integrated has_province_modifier = half_orcish_majority_coexisting has_province_modifier = half_orcish_majority_oppressed has_province_modifier = half_orcish_minority_integrated_large has_province_modifier = half_orcish_minority_coexisting_large has_province_modifier = half_orcish_minority_oppressed_large has_province_modifier = half_orcish_minority_integrated_small has_province_modifier = half_orcish_minority_coexisting_small has_province_modifier = half_orcish_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHalfling
+	random = no
+	text = {
+		localisation_key = halfling_majority_primary
+		trigger = { has_province_modifier = halfling_majority_primary }
+	}
+	text = {
+		localisation_key = halfling_majority_integrated
+		trigger = { has_province_modifier = halfling_majority_integrated }
+	}
+	text = {
+		localisation_key = halfling_majority_coexisting
+		trigger = { has_province_modifier = halfling_majority_coexisting }
+	}
+	text = {
+		localisation_key = halfling_majority_oppressed
+		trigger = { has_province_modifier = halfling_majority_oppressed }
+	}
+	text = {
+		localisation_key = halfling_minority_integrated_large
+		trigger = { has_province_modifier = halfling_minority_integrated_large }
+	}
+	text = {
+		localisation_key = halfling_minority_coexisting_large
+		trigger = { has_province_modifier = halfling_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = halfling_minority_oppressed_large
+		trigger = { has_province_modifier = halfling_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = halfling_minority_integrated_small
+		trigger = { has_province_modifier = halfling_minority_integrated_small }
+	}
+	text = {
+		localisation_key = halfling_minority_coexisting_small
+		trigger = { has_province_modifier = halfling_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = halfling_minority_oppressed_small
+		trigger = { has_province_modifier = halfling_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHalfling
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_halfling
+		trigger = { OR = { has_province_modifier = halfling_majority_primary has_province_modifier = halfling_majority_integrated has_province_modifier = halfling_majority_coexisting has_province_modifier = halfling_majority_oppressed has_province_modifier = halfling_minority_integrated_large has_province_modifier = halfling_minority_coexisting_large has_province_modifier = halfling_minority_oppressed_large has_province_modifier = halfling_minority_integrated_small has_province_modifier = halfling_minority_coexisting_small has_province_modifier = halfling_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHarimari
+	random = no
+	text = {
+		localisation_key = harimari_majority_primary
+		trigger = { has_province_modifier = harimari_majority_primary }
+	}
+	text = {
+		localisation_key = harimari_majority_integrated
+		trigger = { has_province_modifier = harimari_majority_integrated }
+	}
+	text = {
+		localisation_key = harimari_majority_coexisting
+		trigger = { has_province_modifier = harimari_majority_coexisting }
+	}
+	text = {
+		localisation_key = harimari_majority_oppressed
+		trigger = { has_province_modifier = harimari_majority_oppressed }
+	}
+	text = {
+		localisation_key = harimari_minority_integrated_large
+		trigger = { has_province_modifier = harimari_minority_integrated_large }
+	}
+	text = {
+		localisation_key = harimari_minority_coexisting_large
+		trigger = { has_province_modifier = harimari_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = harimari_minority_oppressed_large
+		trigger = { has_province_modifier = harimari_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = harimari_minority_integrated_small
+		trigger = { has_province_modifier = harimari_minority_integrated_small }
+	}
+	text = {
+		localisation_key = harimari_minority_coexisting_small
+		trigger = { has_province_modifier = harimari_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = harimari_minority_oppressed_small
+		trigger = { has_province_modifier = harimari_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHarimari
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_harimari
+		trigger = { OR = { has_province_modifier = harimari_majority_primary has_province_modifier = harimari_majority_integrated has_province_modifier = harimari_majority_coexisting has_province_modifier = harimari_majority_oppressed has_province_modifier = harimari_minority_integrated_large has_province_modifier = harimari_minority_coexisting_large has_province_modifier = harimari_minority_oppressed_large has_province_modifier = harimari_minority_integrated_small has_province_modifier = harimari_minority_coexisting_small has_province_modifier = harimari_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHarpy
+	random = no
+	text = {
+		localisation_key = harpy_majority_primary
+		trigger = { has_province_modifier = harpy_majority_primary }
+	}
+	text = {
+		localisation_key = harpy_majority_integrated
+		trigger = { has_province_modifier = harpy_majority_integrated }
+	}
+	text = {
+		localisation_key = harpy_majority_coexisting
+		trigger = { has_province_modifier = harpy_majority_coexisting }
+	}
+	text = {
+		localisation_key = harpy_majority_oppressed
+		trigger = { has_province_modifier = harpy_majority_oppressed }
+	}
+	text = {
+		localisation_key = harpy_minority_integrated_large
+		trigger = { has_province_modifier = harpy_minority_integrated_large }
+	}
+	text = {
+		localisation_key = harpy_minority_coexisting_large
+		trigger = { has_province_modifier = harpy_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = harpy_minority_oppressed_large
+		trigger = { has_province_modifier = harpy_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = harpy_minority_integrated_small
+		trigger = { has_province_modifier = harpy_minority_integrated_small }
+	}
+	text = {
+		localisation_key = harpy_minority_coexisting_small
+		trigger = { has_province_modifier = harpy_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = harpy_minority_oppressed_small
+		trigger = { has_province_modifier = harpy_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHarpy
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_harpy
+		trigger = { OR = { has_province_modifier = harpy_majority_primary has_province_modifier = harpy_majority_integrated has_province_modifier = harpy_majority_coexisting has_province_modifier = harpy_majority_oppressed has_province_modifier = harpy_minority_integrated_large has_province_modifier = harpy_minority_coexisting_large has_province_modifier = harpy_minority_oppressed_large has_province_modifier = harpy_minority_integrated_small has_province_modifier = harpy_minority_coexisting_small has_province_modifier = harpy_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHobgoblin
+	random = no
+	text = {
+		localisation_key = hobgoblin_majority_primary
+		trigger = { has_province_modifier = hobgoblin_majority_primary }
+	}
+	text = {
+		localisation_key = hobgoblin_majority_integrated
+		trigger = { has_province_modifier = hobgoblin_majority_integrated }
+	}
+	text = {
+		localisation_key = hobgoblin_majority_coexisting
+		trigger = { has_province_modifier = hobgoblin_majority_coexisting }
+	}
+	text = {
+		localisation_key = hobgoblin_majority_oppressed
+		trigger = { has_province_modifier = hobgoblin_majority_oppressed }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_integrated_large
+		trigger = { has_province_modifier = hobgoblin_minority_integrated_large }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_coexisting_large
+		trigger = { has_province_modifier = hobgoblin_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_oppressed_large
+		trigger = { has_province_modifier = hobgoblin_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_integrated_small
+		trigger = { has_province_modifier = hobgoblin_minority_integrated_small }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_coexisting_small
+		trigger = { has_province_modifier = hobgoblin_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = hobgoblin_minority_oppressed_small
+		trigger = { has_province_modifier = hobgoblin_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHobgoblin
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_hobgoblin
+		trigger = { OR = { has_province_modifier = hobgoblin_majority_primary has_province_modifier = hobgoblin_majority_integrated has_province_modifier = hobgoblin_majority_coexisting has_province_modifier = hobgoblin_majority_oppressed has_province_modifier = hobgoblin_minority_integrated_large has_province_modifier = hobgoblin_minority_coexisting_large has_province_modifier = hobgoblin_minority_oppressed_large has_province_modifier = hobgoblin_minority_integrated_small has_province_modifier = hobgoblin_minority_coexisting_small has_province_modifier = hobgoblin_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopHuman
+	random = no
+	text = {
+		localisation_key = human_majority_primary
+		trigger = { has_province_modifier = human_majority_primary }
+	}
+	text = {
+		localisation_key = human_majority_integrated
+		trigger = { has_province_modifier = human_majority_integrated }
+	}
+	text = {
+		localisation_key = human_majority_coexisting
+		trigger = { has_province_modifier = human_majority_coexisting }
+	}
+	text = {
+		localisation_key = human_majority_oppressed
+		trigger = { has_province_modifier = human_majority_oppressed }
+	}
+	text = {
+		localisation_key = human_minority_integrated_large
+		trigger = { has_province_modifier = human_minority_integrated_large }
+	}
+	text = {
+		localisation_key = human_minority_coexisting_large
+		trigger = { has_province_modifier = human_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = human_minority_oppressed_large
+		trigger = { has_province_modifier = human_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = human_minority_integrated_small
+		trigger = { has_province_modifier = human_minority_integrated_small }
+	}
+	text = {
+		localisation_key = human_minority_coexisting_small
+		trigger = { has_province_modifier = human_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = human_minority_oppressed_small
+		trigger = { has_province_modifier = human_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineHuman
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_human
+		trigger = { OR = { has_province_modifier = human_majority_primary has_province_modifier = human_majority_integrated has_province_modifier = human_majority_coexisting has_province_modifier = human_majority_oppressed has_province_modifier = human_minority_integrated_large has_province_modifier = human_minority_coexisting_large has_province_modifier = human_minority_oppressed_large has_province_modifier = human_minority_integrated_small has_province_modifier = human_minority_coexisting_small has_province_modifier = human_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopKobold
+	random = no
+	text = {
+		localisation_key = kobold_majority_primary
+		trigger = { has_province_modifier = kobold_majority_primary }
+	}
+	text = {
+		localisation_key = kobold_majority_integrated
+		trigger = { has_province_modifier = kobold_majority_integrated }
+	}
+	text = {
+		localisation_key = kobold_majority_coexisting
+		trigger = { has_province_modifier = kobold_majority_coexisting }
+	}
+	text = {
+		localisation_key = kobold_majority_oppressed
+		trigger = { has_province_modifier = kobold_majority_oppressed }
+	}
+	text = {
+		localisation_key = kobold_minority_integrated_large
+		trigger = { has_province_modifier = kobold_minority_integrated_large }
+	}
+	text = {
+		localisation_key = kobold_minority_coexisting_large
+		trigger = { has_province_modifier = kobold_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = kobold_minority_oppressed_large
+		trigger = { has_province_modifier = kobold_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = kobold_minority_integrated_small
+		trigger = { has_province_modifier = kobold_minority_integrated_small }
+	}
+	text = {
+		localisation_key = kobold_minority_coexisting_small
+		trigger = { has_province_modifier = kobold_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = kobold_minority_oppressed_small
+		trigger = { has_province_modifier = kobold_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineKobold
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_kobold
+		trigger = { OR = { has_province_modifier = kobold_majority_primary has_province_modifier = kobold_majority_integrated has_province_modifier = kobold_majority_coexisting has_province_modifier = kobold_majority_oppressed has_province_modifier = kobold_minority_integrated_large has_province_modifier = kobold_minority_coexisting_large has_province_modifier = kobold_minority_oppressed_large has_province_modifier = kobold_minority_integrated_small has_province_modifier = kobold_minority_coexisting_small has_province_modifier = kobold_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLizardfolk
+	random = no
+	text = {
+		localisation_key = lizardfolk_majority_primary
+		trigger = { has_province_modifier = lizardfolk_majority_primary }
+	}
+	text = {
+		localisation_key = lizardfolk_majority_integrated
+		trigger = { has_province_modifier = lizardfolk_majority_integrated }
+	}
+	text = {
+		localisation_key = lizardfolk_majority_coexisting
+		trigger = { has_province_modifier = lizardfolk_majority_coexisting }
+	}
+	text = {
+		localisation_key = lizardfolk_majority_oppressed
+		trigger = { has_province_modifier = lizardfolk_majority_oppressed }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_integrated_large
+		trigger = { has_province_modifier = lizardfolk_minority_integrated_large }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_coexisting_large
+		trigger = { has_province_modifier = lizardfolk_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_oppressed_large
+		trigger = { has_province_modifier = lizardfolk_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_integrated_small
+		trigger = { has_province_modifier = lizardfolk_minority_integrated_small }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_coexisting_small
+		trigger = { has_province_modifier = lizardfolk_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = lizardfolk_minority_oppressed_small
+		trigger = { has_province_modifier = lizardfolk_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineLizardfolk
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_lizardfolk
+		trigger = { OR = { has_province_modifier = lizardfolk_majority_primary has_province_modifier = lizardfolk_majority_integrated has_province_modifier = lizardfolk_majority_coexisting has_province_modifier = lizardfolk_majority_oppressed has_province_modifier = lizardfolk_minority_integrated_large has_province_modifier = lizardfolk_minority_coexisting_large has_province_modifier = lizardfolk_minority_oppressed_large has_province_modifier = lizardfolk_minority_integrated_small has_province_modifier = lizardfolk_minority_coexisting_small has_province_modifier = lizardfolk_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopMechanim
+	random = no
+	text = {
+		localisation_key = mechanim_majority_primary
+		trigger = { has_province_modifier = mechanim_majority_primary }
+	}
+	text = {
+		localisation_key = mechanim_majority_integrated
+		trigger = { has_province_modifier = mechanim_majority_integrated }
+	}
+	text = {
+		localisation_key = mechanim_majority_coexisting
+		trigger = { has_province_modifier = mechanim_majority_coexisting }
+	}
+	text = {
+		localisation_key = mechanim_majority_oppressed
+		trigger = { has_province_modifier = mechanim_majority_oppressed }
+	}
+	text = {
+		localisation_key = mechanim_minority_integrated_large
+		trigger = { has_province_modifier = mechanim_minority_integrated_large }
+	}
+	text = {
+		localisation_key = mechanim_minority_coexisting_large
+		trigger = { has_province_modifier = mechanim_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = mechanim_minority_oppressed_large
+		trigger = { has_province_modifier = mechanim_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = mechanim_minority_integrated_small
+		trigger = { has_province_modifier = mechanim_minority_integrated_small }
+	}
+	text = {
+		localisation_key = mechanim_minority_coexisting_small
+		trigger = { has_province_modifier = mechanim_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = mechanim_minority_oppressed_small
+		trigger = { has_province_modifier = mechanim_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineMechanim
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_mechanim
+		trigger = { OR = { has_province_modifier = mechanim_majority_primary has_province_modifier = mechanim_majority_integrated has_province_modifier = mechanim_majority_coexisting has_province_modifier = mechanim_majority_oppressed has_province_modifier = mechanim_minority_integrated_large has_province_modifier = mechanim_minority_coexisting_large has_province_modifier = mechanim_minority_oppressed_large has_province_modifier = mechanim_minority_integrated_small has_province_modifier = mechanim_minority_coexisting_small has_province_modifier = mechanim_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopOgre
+	random = no
+	text = {
+		localisation_key = ogre_majority_primary
+		trigger = { has_province_modifier = ogre_majority_primary }
+	}
+	text = {
+		localisation_key = ogre_majority_integrated
+		trigger = { has_province_modifier = ogre_majority_integrated }
+	}
+	text = {
+		localisation_key = ogre_majority_coexisting
+		trigger = { has_province_modifier = ogre_majority_coexisting }
+	}
+	text = {
+		localisation_key = ogre_majority_oppressed
+		trigger = { has_province_modifier = ogre_majority_oppressed }
+	}
+	text = {
+		localisation_key = ogre_minority_integrated_large
+		trigger = { has_province_modifier = ogre_minority_integrated_large }
+	}
+	text = {
+		localisation_key = ogre_minority_coexisting_large
+		trigger = { has_province_modifier = ogre_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = ogre_minority_oppressed_large
+		trigger = { has_province_modifier = ogre_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = ogre_minority_integrated_small
+		trigger = { has_province_modifier = ogre_minority_integrated_small }
+	}
+	text = {
+		localisation_key = ogre_minority_coexisting_small
+		trigger = { has_province_modifier = ogre_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = ogre_minority_oppressed_small
+		trigger = { has_province_modifier = ogre_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineOgre
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_ogre
+		trigger = { OR = { has_province_modifier = ogre_majority_primary has_province_modifier = ogre_majority_integrated has_province_modifier = ogre_majority_coexisting has_province_modifier = ogre_majority_oppressed has_province_modifier = ogre_minority_integrated_large has_province_modifier = ogre_minority_coexisting_large has_province_modifier = ogre_minority_oppressed_large has_province_modifier = ogre_minority_integrated_small has_province_modifier = ogre_minority_coexisting_small has_province_modifier = ogre_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopOrcish
+	random = no
+	text = {
+		localisation_key = orcish_majority_primary
+		trigger = { has_province_modifier = orcish_majority_primary }
+	}
+	text = {
+		localisation_key = orcish_majority_integrated
+		trigger = { has_province_modifier = orcish_majority_integrated }
+	}
+	text = {
+		localisation_key = orcish_majority_coexisting
+		trigger = { has_province_modifier = orcish_majority_coexisting }
+	}
+	text = {
+		localisation_key = orcish_majority_oppressed
+		trigger = { has_province_modifier = orcish_majority_oppressed }
+	}
+	text = {
+		localisation_key = orcish_minority_integrated_large
+		trigger = { has_province_modifier = orcish_minority_integrated_large }
+	}
+	text = {
+		localisation_key = orcish_minority_coexisting_large
+		trigger = { has_province_modifier = orcish_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = orcish_minority_oppressed_large
+		trigger = { has_province_modifier = orcish_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = orcish_minority_integrated_small
+		trigger = { has_province_modifier = orcish_minority_integrated_small }
+	}
+	text = {
+		localisation_key = orcish_minority_coexisting_small
+		trigger = { has_province_modifier = orcish_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = orcish_minority_oppressed_small
+		trigger = { has_province_modifier = orcish_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineOrcish
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_orcish
+		trigger = { OR = { has_province_modifier = orcish_majority_primary has_province_modifier = orcish_majority_integrated has_province_modifier = orcish_majority_coexisting has_province_modifier = orcish_majority_oppressed has_province_modifier = orcish_minority_integrated_large has_province_modifier = orcish_minority_coexisting_large has_province_modifier = orcish_minority_oppressed_large has_province_modifier = orcish_minority_integrated_small has_province_modifier = orcish_minority_coexisting_small has_province_modifier = orcish_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopRuinborn
+	random = no
+	text = {
+		localisation_key = ruinborn_majority_primary
+		trigger = { has_province_modifier = ruinborn_majority_primary }
+	}
+	text = {
+		localisation_key = ruinborn_majority_integrated
+		trigger = { has_province_modifier = ruinborn_majority_integrated }
+	}
+	text = {
+		localisation_key = ruinborn_majority_coexisting
+		trigger = { has_province_modifier = ruinborn_majority_coexisting }
+	}
+	text = {
+		localisation_key = ruinborn_majority_oppressed
+		trigger = { has_province_modifier = ruinborn_majority_oppressed }
+	}
+	text = {
+		localisation_key = ruinborn_minority_integrated_large
+		trigger = { has_province_modifier = ruinborn_minority_integrated_large }
+	}
+	text = {
+		localisation_key = ruinborn_minority_coexisting_large
+		trigger = { has_province_modifier = ruinborn_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = ruinborn_minority_oppressed_large
+		trigger = { has_province_modifier = ruinborn_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = ruinborn_minority_integrated_small
+		trigger = { has_province_modifier = ruinborn_minority_integrated_small }
+	}
+	text = {
+		localisation_key = ruinborn_minority_coexisting_small
+		trigger = { has_province_modifier = ruinborn_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = ruinborn_minority_oppressed_small
+		trigger = { has_province_modifier = ruinborn_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineRuinborn
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_ruinborn
+		trigger = { OR = { has_province_modifier = ruinborn_majority_primary has_province_modifier = ruinborn_majority_integrated has_province_modifier = ruinborn_majority_coexisting has_province_modifier = ruinborn_majority_oppressed has_province_modifier = ruinborn_minority_integrated_large has_province_modifier = ruinborn_minority_coexisting_large has_province_modifier = ruinborn_minority_oppressed_large has_province_modifier = ruinborn_minority_integrated_small has_province_modifier = ruinborn_minority_coexisting_small has_province_modifier = ruinborn_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopTroll
+	random = no
+	text = {
+		localisation_key = troll_majority_primary
+		trigger = { has_province_modifier = troll_majority_primary }
+	}
+	text = {
+		localisation_key = troll_majority_integrated
+		trigger = { has_province_modifier = troll_majority_integrated }
+	}
+	text = {
+		localisation_key = troll_majority_coexisting
+		trigger = { has_province_modifier = troll_majority_coexisting }
+	}
+	text = {
+		localisation_key = troll_majority_oppressed
+		trigger = { has_province_modifier = troll_majority_oppressed }
+	}
+	text = {
+		localisation_key = troll_minority_integrated_large
+		trigger = { has_province_modifier = troll_minority_integrated_large }
+	}
+	text = {
+		localisation_key = troll_minority_coexisting_large
+		trigger = { has_province_modifier = troll_minority_coexisting_large }
+	}
+	text = {
+		localisation_key = troll_minority_oppressed_large
+		trigger = { has_province_modifier = troll_minority_oppressed_large }
+	}
+	text = {
+		localisation_key = troll_minority_integrated_small
+		trigger = { has_province_modifier = troll_minority_integrated_small }
+	}
+	text = {
+		localisation_key = troll_minority_coexisting_small
+		trigger = { has_province_modifier = troll_minority_coexisting_small }
+	}
+	text = {
+		localisation_key = troll_minority_oppressed_small
+		trigger = { has_province_modifier = troll_minority_oppressed_small }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}
+
+defined_text = {
+	name = GetAnbPopLineTroll
+	random = no
+	text = {
+		localisation_key = anb_map_mode_pop_line_troll
+		trigger = { OR = { has_province_modifier = troll_majority_primary has_province_modifier = troll_majority_integrated has_province_modifier = troll_majority_coexisting has_province_modifier = troll_majority_oppressed has_province_modifier = troll_minority_integrated_large has_province_modifier = troll_minority_coexisting_large has_province_modifier = troll_minority_oppressed_large has_province_modifier = troll_minority_integrated_small has_province_modifier = troll_minority_coexisting_small has_province_modifier = troll_minority_oppressed_small } }
+	}
+	text = {
+		localisation_key = anb_map_mode_nothing
+	}
+}

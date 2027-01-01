@@ -1,0 +1,176 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mapmode_dwarven_holds"
+		texturefile = "gfx//interface//mapmode_anb_dwarven_hold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_raj"
+		texturefile = "gfx//interface//mapmode_anb_raj.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_lake_federation"
+		texturefile = "gfx//interface//mapmode_anb_lakefed.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_roads"
+		texturefile = "gfx//interface//mapmode_anb_roads.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_holy_sites"
+		texturefile = "gfx//interface//mapmode_anb_holysites.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_centaur"
+		texturefile = "gfx//interface//mapmode_anb_population_centaur.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_dwarven"
+		texturefile = "gfx//interface//mapmode_anb_population_dwarven.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_elven"
+		texturefile = "gfx//interface//mapmode_anb_population_elven.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_gnollish"
+		texturefile = "gfx//interface//mapmode_anb_population_gnollish.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_gnomish"
+		texturefile = "gfx//interface//mapmode_anb_population_gnomish.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_goblin"
+		texturefile = "gfx//interface//mapmode_anb_population_goblin.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_half_elven"
+		texturefile = "gfx//interface//mapmode_anb_population_half_elven.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_half_orcish"
+		texturefile = "gfx//interface//mapmode_anb_population_half_orcish.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_halfling"
+		texturefile = "gfx//interface//mapmode_anb_population_halfling.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_harimari"
+		texturefile = "gfx//interface//mapmode_anb_population_harimari.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_harpy"
+		texturefile = "gfx//interface//mapmode_anb_population_harpy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_hobgoblin"
+		texturefile = "gfx//interface//mapmode_anb_population_hobgoblin.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_human"
+		texturefile = "gfx//interface//mapmode_anb_population_human.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_kobold"
+		texturefile = "gfx//interface//mapmode_anb_population_kobold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_lizardfolk"
+		texturefile = "gfx//interface//mapmode_anb_population_lizardfolk.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_mechanim"
+		texturefile = "gfx//interface//mapmode_anb_population_mechanim.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_ogre"
+		texturefile = "gfx//interface//mapmode_anb_population_ogre.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_orcish"
+		texturefile = "gfx//interface//mapmode_anb_population_orcish.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_ruinborn"
+		texturefile = "gfx//interface//mapmode_anb_population_ruinborn.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_mapmode_population_troll"
+		texturefile = "gfx//interface//mapmode_anb_population_troll.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		noOfFrames = 2
+	}
+}

@@ -5,6 +5,7 @@ Includes = {
 	"standardfuncsgfx.fxh"
 	"pdxmap.fxh"
 	"shadow.fxh"
+	"groundnormal.fxh"
 }
 
 
@@ -40,7 +41,7 @@ PixelShader =
 			MinFilter = "Linear"
 		}
 
-		HeightNormal = 
+		TerrainColorTint = 
 		{
 			AddressV = "Wrap"
 			MagFilter = "Linear"
@@ -50,7 +51,7 @@ PixelShader =
 			MinFilter = "Linear"
 		}
 
-		TerrainColorTint = 
+		TerrainColorTintSecond = 
 		{
 			AddressV = "Wrap"
 			MagFilter = "Linear"
@@ -60,7 +61,7 @@ PixelShader =
 			MinFilter = "Linear"
 		}
 
-		TerrainColorTintSecond = 
+		TerrainNormal = 
 		{
 			AddressV = "Wrap"
 			MagFilter = "Linear"
@@ -70,22 +71,12 @@ PixelShader =
 			MinFilter = "Linear"
 		}
 
-		TerrainNormal = 
-		{
-			AddressV = "Wrap"
-			MagFilter = "Linear"
-			AddressU = "Wrap"
-			Index = 4
-			MipFilter = "Linear"
-			MinFilter = "Linear"
-		}
-
 		TerrainIDMap = 
 		{
 			AddressV = "Clamp"
 			MagFilter = "Point"
 			AddressU = "Clamp"
-			Index = 5
+			Index = 4
 			MipFilter = "None"
 			MinFilter = "Point"
 		}
@@ -95,7 +86,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 6
+			Index = 5
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -105,7 +96,7 @@ PixelShader =
 			AddressV = "Clamp"
 			MagFilter = "Point"
 			AddressU = "Clamp"
-			Index = 7
+			Index = 6
 			MipFilter = "Point"
 			MinFilter = "Point"
 		}
@@ -115,7 +106,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 8
+			Index = 7
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -125,7 +116,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 9
+			Index = 8
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -135,7 +126,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 10
+			Index = 9
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -145,7 +136,7 @@ PixelShader =
 			AddressV = "Clamp"
 			MagFilter = "Point"
 			AddressU = "Clamp"
-			Index = 11
+			Index = 10
 			MipFilter = "Point"
 			MinFilter = "Point"
 		}
@@ -155,7 +146,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 12
+			Index = 11
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -165,7 +156,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 13
+			Index = 12
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -175,7 +166,7 @@ PixelShader =
 			AddressV = "Clamp"
 			MagFilter = "Linear"
 			AddressU = "Clamp"
-			Index = 14
+			Index = 13
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -185,7 +176,7 @@ PixelShader =
 			AddressV = "Wrap"
 			MagFilter = "Linear"
 			AddressU = "Wrap"
-			Index = 15
+			Index = 14
 			MipFilter = "Linear"
 			MinFilter = "Linear"
 		}
@@ -422,7 +413,7 @@ PixelShader =
 		float4 main( VS_OUTPUT_TERRAIN Input ) : PDX_COLOR
 		{
 			clip( WATER_HEIGHT - Input.prepos.y + TERRAIN_WATER_CLIP_HEIGHT );
-			float3 normal = normalize( tex2D( HeightNormal,Input.uv2 ).rbg - 0.5f );
+			float3 normal = GetGroundNormal( HeightTexture, Input.uv2 );
 			float3 diffuseColor = tex2D( TerrainDiffuse, Input.uv2 * float2(( MAP_SIZE_X / 32.0f ), ( MAP_SIZE_Y / 32.0f ) ) ).rgb;
 			float3 waterColorTint = tex2D( TerrainColorTint, Input.uv2 ).rgb;
 			
@@ -493,7 +484,7 @@ PixelShader =
 			
 			float lod = clamp( trunc( mipmapLevel( vTileRepeat ) - 0.5f ), 0.0f, 6.0f );
 			float vMipTexels = pow( 2.0f, ATLAS_TEXEL_POW2_EXPONENT - lod );
-			float3 vHeightNormalSample = normalize( tex2D( HeightNormal, Input.uv2 ).rbg - 0.5f );
+			float3 vGroundNormal = GetGroundNormal( HeightTexture, Input.uv2 );
 			
 			float4 vTerrainSamplePosition = sample_terrain( IndexU.w, IndexV.w, vTileRepeat, vMipTexels, lod, NUM_TILES );
 			float4 vTerrainDiffuseSample = tex2Dlod( TerrainDiffuse, vTerrainSamplePosition );
@@ -566,14 +557,19 @@ PixelShader =
 			if( vColorMapSample.a < fTestThreshold )
 		#endif
 			{
-				vHeightNormalSample = CalcNormalForLighting( vHeightNormalSample, vTerrainNormalSample );
+				vGroundNormal = CalcNormalForLighting( vGroundNormal, vTerrainNormalSample );
 
 				vTerrainDiffuseSample.rgb = GetOverlay( vTerrainDiffuseSample.rgb, TerrainColor, 0.75f );
-				vTerrainDiffuseSample.rgb = ApplySnow( vTerrainDiffuseSample.rgb, Input.prepos, vHeightNormalSample, vFoWColor, FoWDiffuse );
-				vTerrainDiffuseSample.rgb = ApplyMonsoon( vTerrainDiffuseSample.rgb, Input.prepos, vHeightNormalSample, vMudNormalSample, vMonsoonColor, vTerrainDiffuseSample.a, vMudDiffuseSample.rgb );
+				// The grid is coarser from far away and just below the water along the coasts and rivers, where snow and mud would be missing
+				float3 vGroundPos = float3( Input.prepos.x, tex2D( HeightTexture, Input.uv2 ).x * 51.0f, Input.prepos.z );
+			#ifndef USE_VERTEX_TEXTURE
+				vGroundPos.y -= 0.30f; // Anbennar lowers the grid by this much in the vertex shader
+			#endif
+				vTerrainDiffuseSample.rgb = ApplySnow( vTerrainDiffuseSample.rgb, vGroundPos, vGroundNormal, vFoWColor, FoWDiffuse );
+				vTerrainDiffuseSample.rgb = ApplyMonsoon( vTerrainDiffuseSample.rgb, vGroundPos, vGroundNormal, vMudNormalSample, vMonsoonColor, vTerrainDiffuseSample.a, vMudDiffuseSample.rgb );
 				vTerrainDiffuseSample.rgb = calculate_secondary_compressed( Input.uv, vTerrainDiffuseSample.rgb, Input.prepos.xz );
 
-				vOut = CalculateMapLighting( vTerrainDiffuseSample.rgb, vHeightNormalSample );
+				vOut = CalculateMapLighting( vTerrainDiffuseSample.rgb, vGroundNormal );
 			}
 	#endif	// end TERRAIN_SHADER
 	#ifdef COLOR_SHADER
@@ -585,7 +581,7 @@ PixelShader =
 
 				float2 vBlend = float2( 0.4f, 0.45f );
 				vOut = ( dot( vTerrainDiffuseSample.rgb, GREYIFY ) * vBlend.x + vColorMapSample.rgb * vBlend.y );
-				vOut = CalculateMapLighting( vOut, vHeightNormalSample );
+				vOut = CalculateMapLighting( vOut, vGroundNormal );
 				vOut = calculate_secondary( Input.uv, vOut, Input.prepos.xz );
 			}
 	#endif	// end COLOR_SHADER

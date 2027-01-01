@@ -8,4 +8,4 @@ picture="thumbnail.png"
 dependencies={
 	"Anbennar: A Fantasy Total Conversion"
 }
-supported_version="v1.37.5.0"
+supported_version="v1.39.0.0"

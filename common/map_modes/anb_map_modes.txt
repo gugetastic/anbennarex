@@ -1,0 +1,970 @@
+# All dwarven holds by dig level, their condition as stripes
+dwarven_holds = {
+	category = political
+	entry = {
+		limit = {
+			NOT = { province_group = hold_province }
+		}
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = ruined_hold
+		}
+		color = { 150 125 70 }
+		stripes = { 130 25 25 }
+		text = anb_map_mode_hold_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = partially_ruined_hold
+		}
+		color = { 150 125 70 }
+		stripes = { 190 60 45 }
+		text = anb_map_mode_hold_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = damaged_hold
+		}
+		color = { 150 125 70 }
+		stripes = { 210 90 60 }
+		text = anb_map_mode_hold_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = infested_hold
+		}
+		color = { 150 125 70 }
+		stripes = { 150 40 95 }
+		text = anb_map_mode_hold_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_dig_level_and_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = hold_being_restored
+		}
+		color = { 150 125 70 }
+		stripes = { 240 140 30 }
+		text = anb_map_mode_hold_condition
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_11
+		}
+		color = { 255 255 85 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_10
+		}
+		color = { 242 247 78 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_9
+		}
+		color = { 224 224 71 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_8
+		}
+		color = { 206 201 64 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_7
+		}
+		color = { 188 178 57 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_6
+		}
+		color = { 170 155 50 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_5
+		}
+		color = { 152 132 43 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_4
+		}
+		color = { 134 109 36 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_3
+		}
+		color = { 116 86 29 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_2
+		}
+		color = { 98 63 22 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dig_1
+		}
+		color = { 80 40 15 }
+		text = anb_map_mode_dig_level
+	}
+	entry = {
+		color = { 150 125 70 }
+	}
+}
+
+# The ranks of the Raj
+raj = {
+	category = political
+	entry = {
+		limit = {
+			owner = { has_reform = raja_reform }
+		}
+		color = { 80 20 110 }
+		text = anb_map_mode_raj_raja
+	}
+	entry = {
+		limit = {
+			owner = { is_subject_of_type = vizier_vassal }
+		}
+		color = { 240 140 20 }
+		text = anb_map_mode_raj_vizier
+	}
+	entry = {
+		limit = {
+			owner = { is_subject_of_type = great_daimyo_vassal }
+		}
+		color = { 145 100 170 }
+		text = anb_map_mode_raj_senapti
+	}
+	entry = {
+		limit = {
+			owner = { is_subject_of_type = daimyo_vassal }
+		}
+		color = { 210 180 230 }
+		text = anb_map_mode_raj_prabhi
+	}
+}
+
+# The members by standing, with the same steps as getLakeFedStanding
+lake_federation = {
+	category = political
+	entry = {
+		limit = {
+			NOT = { owner = { has_country_modifier = lake_federation_member } }
+		}
+	}
+	entry = {
+		limit = {
+			owner = { has_country_flag = federation_leader }
+		}
+		color = { 255 0 190 }
+		text = anb_map_mode_lake_leader
+	}
+	entry = {
+		limit = {
+			owner = { NOT = { any_known_country = { check_variable = { which = FederationPoints which = PREV } } } }
+		}
+		color = { 0 255 239 }
+		text = anb_map_mode_lake_standing
+	}
+	entry = {
+		limit = {
+			owner = { NOT = { calc_true_if = { all_known_country = { check_variable = { which = FederationPoints which = PREV } } amount = 4 } } }
+		}
+		color = { 35 206 255 }
+		text = anb_map_mode_lake_standing
+	}
+	entry = {
+		limit = {
+			owner = { NOT = { calc_true_if = { all_known_country = { check_variable = { which = FederationPoints which = PREV } } amount = 8 } } }
+		}
+		color = { 0 255 0 }
+		text = anb_map_mode_lake_standing
+	}
+	entry = {
+		limit = {
+			owner = { NOT = { calc_true_if = { all_known_country = { check_variable = { which = FederationPoints which = PREV } } amount = 15 } } }
+		}
+		color = { 255 160 0 }
+		text = anb_map_mode_lake_standing
+	}
+	entry = {
+		limit = {
+			owner = { NOT = { calc_true_if = { all_known_country = { check_variable = { which = FederationPoints which = PREV } } amount = 25 } } }
+		}
+		color = { 255 230 0 }
+		text = anb_map_mode_lake_standing
+	}
+	entry = {
+		color = { 255 50 50 }
+		text = anb_map_mode_lake_standing
+	}
+}
+
+# Roads by kind: rails, magic, silk roads, dwarven roads, others. Upgraded ones have stripes
+roads = {
+	category = political
+	entry = {
+		limit = {
+			has_province_modifier = rocket_rail
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 155 225 255 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = rocket_rail
+		}
+		color = { 155 225 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = advanced_rail
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 65 185 215 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = advanced_rail
+		}
+		color = { 65 185 215 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = restored_rail
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 80 135 190 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = restored_rail
+		}
+		color = { 80 135 190 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarovar_rail
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 70 85 110 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			has_province_modifier = dwarovar_rail
+		}
+		color = { 70 85 110 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = krak_krakdhumrod_rail has_province_modifier = isobelin_modifier_primitive_subways }
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 95 140 195 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = krak_krakdhumrod_rail has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 95 140 195 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = hyti_magic_trains_on has_province_modifier = gor_vazumbrog_singing_glyphs has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = mandate_mt_waters_modifier has_province_modifier = giberd_wind_towers has_province_modifier = gelkalis_enchanted_bridges }
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 180 90 220 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = hyti_magic_trains_on has_province_modifier = gor_vazumbrog_singing_glyphs has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = mandate_mt_waters_modifier has_province_modifier = giberd_wind_towers has_province_modifier = gelkalis_enchanted_bridges }
+		}
+		color = { 180 90 220 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = silk_road_alkaline_silk has_province_modifier = silk_road_silkstone has_province_modifier = silk_road_liquid_webs has_province_modifier = silk_road_spiderdens }
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 225 195 45 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = silk_road_alkaline_silk has_province_modifier = silk_road_silkstone has_province_modifier = silk_road_liquid_webs has_province_modifier = silk_road_spiderdens }
+		}
+		color = { 225 195 45 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = konolkhatep_ahaadmmoton has_province_modifier = konolkhatep_rrammoton has_province_modifier = konolkhatep_yaikmmoton has_province_modifier = konolkhatep_xhurmmoton has_province_modifier = konolkhatep_igraxmmoton has_province_modifier = konolkhatep_udzalmmoton has_province_modifier = konolkhatep_izermmoton has_province_modifier = konolkhatep_zuraxhmmoton has_province_modifier = konolkhatep_agtmmoton has_province_modifier = konolkhatep_manmmoton has_province_modifier = konolkhatep_tzazikmmoton has_province_modifier = konolkhatep_ozhxummoton has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = buried_pathways }
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 200 140 55 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = konolkhatep_ahaadmmoton has_province_modifier = konolkhatep_rrammoton has_province_modifier = konolkhatep_yaikmmoton has_province_modifier = konolkhatep_xhurmmoton has_province_modifier = konolkhatep_igraxmmoton has_province_modifier = konolkhatep_udzalmmoton has_province_modifier = konolkhatep_izermmoton has_province_modifier = konolkhatep_zuraxhmmoton has_province_modifier = konolkhatep_agtmmoton has_province_modifier = konolkhatep_manmmoton has_province_modifier = konolkhatep_tzazikmmoton has_province_modifier = konolkhatep_ozhxummoton has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = buried_pathways }
+		}
+		color = { 200 140 55 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = federation_triunic_road has_province_modifier = golden_highway has_province_modifier = golden_highway_v2 has_province_modifier = malacnar_ynn has_province_modifier = castanor_dragon_road has_province_modifier = castanor_legionway has_province_modifier = R51_pilgrims_road has_province_modifier = krak_basic_road has_province_modifier = krak_nortumrod_road has_province_modifier = lodhum_road has_province_modifier = ravenmarch_swamp_road has_province_modifier = zansap_bronze_road_complete has_province_modifier = pasiragha_mod_pilgrim_path has_province_modifier = pasiragha_mod_debate_road has_province_modifier = pasiragha_mod_though_highway has_province_modifier = L36_lovers_road has_province_modifier = G79_dominant_trade_route_of_taychend has_province_modifier = G64_paved_new_loop has_province_modifier = A24_the_high_way has_province_modifier = H51_rudmens_route_level_1 has_province_modifier = H51_rudmens_route_level_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_jayek_bridge has_province_modifier = G57_amdrivos }
+			OR = { has_province_modifier = golden_highway_v2 has_province_modifier = konolkhatep_ahaadmmoton_upgraded has_province_modifier = konolkhatep_rrammoton_upgraded has_province_modifier = konolkhatep_yaikmmoton_upgraded has_province_modifier = konolkhatep_xhurmmoton_upgraded has_province_modifier = konolkhatep_igraxmmoton_upgraded has_province_modifier = konolkhatep_udzalmmoton_upgraded has_province_modifier = konolkhatep_izermmoton_upgraded has_province_modifier = konolkhatep_zuraxhmmoton_upgraded has_province_modifier = konolkhatep_agtmmoton_upgraded has_province_modifier = konolkhatep_manmmoton_upgraded has_province_modifier = konolkhatep_tzazikmmoton_upgraded has_province_modifier = konolkhatep_ozhxummoton_upgraded has_province_modifier = hyti_magic_trains_on has_province_modifier = krak_krakdhumrod_rail has_province_modifier = gor_vazumbrog_singing_glyphs_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_primitive_subways }
+		}
+		color = { 165 120 60 }
+		stripes = { 235 235 255 }
+		text = anb_map_mode_road
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = federation_triunic_road has_province_modifier = golden_highway has_province_modifier = golden_highway_v2 has_province_modifier = malacnar_ynn has_province_modifier = castanor_dragon_road has_province_modifier = castanor_legionway has_province_modifier = R51_pilgrims_road has_province_modifier = krak_basic_road has_province_modifier = krak_nortumrod_road has_province_modifier = lodhum_road has_province_modifier = ravenmarch_swamp_road has_province_modifier = zansap_bronze_road_complete has_province_modifier = pasiragha_mod_pilgrim_path has_province_modifier = pasiragha_mod_debate_road has_province_modifier = pasiragha_mod_though_highway has_province_modifier = L36_lovers_road has_province_modifier = G79_dominant_trade_route_of_taychend has_province_modifier = G64_paved_new_loop has_province_modifier = A24_the_high_way has_province_modifier = H51_rudmens_route_level_1 has_province_modifier = H51_rudmens_route_level_2 has_province_modifier = H51_rudmens_route_level_3 has_province_modifier = H51_rudmens_route_level_4 has_province_modifier = isobelin_modifier_jayek_bridge has_province_modifier = G57_amdrivos }
+		}
+		color = { 165 120 60 }
+		text = anb_map_mode_road
+	}
+}
+
+# Holy sites by faith, pale while inactive. The temples of the Infernal Court are red stripes
+holy_sites = {
+	category = political
+	entry = {
+		limit = {
+			OR = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_active has_province_modifier = fangaulan_pantheon_bogorr_holy_site_active has_province_modifier = fangaulan_pantheon_gamyi_holy_site_active has_province_modifier = fangaulan_pantheon_junansuar_holy_site_active has_province_modifier = fangaulan_pantheon_kunolo_holy_site_active has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_active has_province_modifier = fangaulan_pantheon_sirik_holy_site_active has_province_modifier = fangaulan_pantheon_zitarr_holy_site_active }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 165 55 200 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_active has_province_modifier = fangaulan_pantheon_bogorr_holy_site_active has_province_modifier = fangaulan_pantheon_gamyi_holy_site_active has_province_modifier = fangaulan_pantheon_junansuar_holy_site_active has_province_modifier = fangaulan_pantheon_kunolo_holy_site_active has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_active has_province_modifier = fangaulan_pantheon_sirik_holy_site_active has_province_modifier = fangaulan_pantheon_zitarr_holy_site_active }
+		}
+		color = { 165 55 200 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = pantheonway_temple has_province_modifier = highest_moon has_province_modifier = adeanscour has_province_modifier = temple_ara has_province_modifier = grand_begga has_province_modifier = minara_bosom has_province_modifier = aldtempel has_province_modifier = mothers_sanctuary has_province_modifier = ryala_temple has_province_modifier = necropolis_minor has_province_modifier = to_munas has_province_modifier = hall_shadowdancer has_province_modifier = dorum_odir_temple has_province_modifier = skaldol_temple }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 240 195 35 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = pantheonway_temple has_province_modifier = highest_moon has_province_modifier = adeanscour has_province_modifier = temple_ara has_province_modifier = grand_begga has_province_modifier = minara_bosom has_province_modifier = aldtempel has_province_modifier = mothers_sanctuary has_province_modifier = ryala_temple has_province_modifier = necropolis_minor has_province_modifier = to_munas has_province_modifier = hall_shadowdancer has_province_modifier = dorum_odir_temple has_province_modifier = skaldol_temple }
+		}
+		color = { 240 195 35 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = muatlaqua_sacred_site_greater has_province_modifier = muatlaqua_sacred_site_lesser has_province_modifier = quahopilo_sacred_site_greater has_province_modifier = quahopilo_sacred_site_lesser }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 235 95 25 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = muatlaqua_sacred_site_greater has_province_modifier = muatlaqua_sacred_site_lesser has_province_modifier = quahopilo_sacred_site_greater has_province_modifier = quahopilo_sacred_site_lesser }
+		}
+		color = { 235 95 25 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_inactive has_province_modifier = fangaulan_pantheon_bogorr_holy_site_inactive has_province_modifier = fangaulan_pantheon_gamyi_holy_site_inactive has_province_modifier = fangaulan_pantheon_junansuar_holy_site_inactive has_province_modifier = fangaulan_pantheon_kunolo_holy_site_inactive has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_inactive has_province_modifier = fangaulan_pantheon_sirik_holy_site_inactive has_province_modifier = fangaulan_pantheon_zitarr_holy_site_inactive }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 205 175 220 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = fangaulan_pantheon_bixanrit_holy_site_inactive has_province_modifier = fangaulan_pantheon_bogorr_holy_site_inactive has_province_modifier = fangaulan_pantheon_gamyi_holy_site_inactive has_province_modifier = fangaulan_pantheon_junansuar_holy_site_inactive has_province_modifier = fangaulan_pantheon_kunolo_holy_site_inactive has_province_modifier = fangaulan_pantheon_rostgrax_holy_site_inactive has_province_modifier = fangaulan_pantheon_sirik_holy_site_inactive has_province_modifier = fangaulan_pantheon_zitarr_holy_site_inactive }
+		}
+		color = { 205 175 220 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = pantheonway_temple_inactive has_province_modifier = highest_moon_inactive has_province_modifier = adeanscour_inactive has_province_modifier = temple_ara_inactive has_province_modifier = grand_begga_inactive has_province_modifier = minara_bosom_inactive has_province_modifier = aldtempel_inactive has_province_modifier = mothers_sanctuary_inactive has_province_modifier = ryala_temple_inactive has_province_modifier = necropolis_minor_inactive has_province_modifier = to_munas_inactive has_province_modifier = hall_shadowdancer_inactive has_province_modifier = dorum_odir_temple_inactive has_province_modifier = skaldol_temple_inactive }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 235 220 160 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = pantheonway_temple_inactive has_province_modifier = highest_moon_inactive has_province_modifier = adeanscour_inactive has_province_modifier = temple_ara_inactive has_province_modifier = grand_begga_inactive has_province_modifier = minara_bosom_inactive has_province_modifier = aldtempel_inactive has_province_modifier = mothers_sanctuary_inactive has_province_modifier = ryala_temple_inactive has_province_modifier = necropolis_minor_inactive has_province_modifier = to_munas_inactive has_province_modifier = hall_shadowdancer_inactive has_province_modifier = dorum_odir_temple_inactive has_province_modifier = skaldol_temple_inactive }
+		}
+		color = { 235 220 160 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = muatlaqua_sacred_site_greater_inactive has_province_modifier = muatlaqua_sacred_site_lesser_inactive has_province_modifier = quahopilo_sacred_site_greater_inactive has_province_modifier = quahopilo_sacred_site_lesser_inactive }
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		color = { 235 190 160 }
+		stripes = { 215 25 25 }
+		text = anb_map_mode_holy_and_infernal_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = muatlaqua_sacred_site_greater_inactive has_province_modifier = muatlaqua_sacred_site_lesser_inactive has_province_modifier = quahopilo_sacred_site_greater_inactive has_province_modifier = quahopilo_sacred_site_lesser_inactive }
+		}
+		color = { 235 190 160 }
+		text = anb_map_mode_holy_site
+	}
+	entry = {
+		limit = {
+			OR = { has_province_modifier = IC_canturian_temple has_province_modifier = IC_forsara_temple has_province_modifier = IC_hedine_temple has_province_modifier = IC_ibberal_temple has_province_modifier = IC_ildran_temple has_province_modifier = IC_kazraiel_temple has_province_modifier = IC_mesner_temple }
+		}
+		stripes = { 215 25 25 }
+		text = anb_map_mode_infernal_site
+	}
+}
