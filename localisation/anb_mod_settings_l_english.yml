@@ -1,4 +1,6 @@
 ﻿l_english:
  MOD_SETTING_spell_effects:0 "Spell Effects"
  MOD_SETTING_spell_effects_desc:0 "Show an effect on the map when a spell is cast."
+ MOD_SETTING_cave_glow:0 "Cave Glow"
+ MOD_SETTING_cave_glow_desc:0 "Show the light of lamps and mushrooms in the Serpentspine map mode."
  MOD_SETTINGS_CATEGORY_map:0 "Map"

@@ -1,0 +1,41 @@
+# What the caves of the Serpentspine map mode look like
+
+# Glowing mushrooms
+cavern = {
+	floor = ground
+	roughness = 1
+	light = {
+		color = { 38 255 227 }
+		brightness = 1.3
+		size = 0.4
+		spacing = 2.2
+		density = 0.55
+	}
+}
+
+# Lamps, as long as somebody lives there
+road = {
+	floor = paved
+	roughness = 0
+	light = {
+		color = { 255 136 58 }
+		brightness = 1.5
+		size = 1.15
+		spacing = 4.5
+		flicker = yes
+	}
+	lit = { is_empty = no }
+}
+
+hold = {
+	floor = paved
+	roughness = 0
+	light = {
+		color = { 255 136 58 }
+		brightness = 2
+		size = 1.15
+		spacing = 4.5
+		flicker = yes
+	}
+	lit = { is_empty = no }
+}

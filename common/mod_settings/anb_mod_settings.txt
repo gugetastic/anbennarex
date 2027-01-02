@@ -2,3 +2,8 @@ spell_effects = {
 	category = map
 	default = yes
 }
+
+cave_glow = {
+	category = map
+	default = yes
+}

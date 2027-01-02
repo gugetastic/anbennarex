@@ -26,6 +26,8 @@
  anb_map_mode_vampires:0 "£icon_vampire_small£ §RThis country has a Vampires estate§!"
  MAPMODE_vampires:0 "Vampires"
  MAPMODE_vampires_DESC:0 "Shows the countries of Cannor that have a Vampires estate, like the Vampire Estate Tracker. Only for countries whose vampires work together with the state."
+ MAPMODE_caves:0 "Serpentspine"
+ MAPMODE_caves_DESC:0 "The caverns, dwarven roads and holds below the mountains. Their floor has the color of the country that owns them."
  anb_map_mode_pop_line_centaur:0 "\n[Root.GetAnbPopCentaur]"
  MAPMODE_population_centaur:0 "Centaur"
  anb_map_mode_pop_line_dwarven:0 "\n[Root.GetAnbPopDwarven]"
